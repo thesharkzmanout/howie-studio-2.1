@@ -1,0 +1,5 @@
+Howie Studio for Mac
+
+1. Drag Howie Studio.app into your Applications folder.
+2. Right-click (or Control-click) Howie Studio.app and choose Open.
+3. Click Open in the confirmation dialog (only required the first time).

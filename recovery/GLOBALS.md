@@ -1,0 +1,713 @@
+# Recovered Package Globals & Static Tables (711 symbols from Howie Studio.exe)
+
+- `main..dict.commonPrefix[*main.file·41]` (.rdata, 32 B @ `0x140ad8820`): raw (32 B): d0d2fe4001000000f071ff4001000000f87bfc4001000000
+- `main..dict.commonPrefix[*main.gotFile]` (.rdata, 32 B @ `0x140ad8840`): raw (32 B): 58d4fe4001000000a072ff4001000000b085fc4001000000
+- `main..inittask` (.data, 3232 B @ `0x1410d52e0`): raw (3232 B): 000000001b000000004332400100000060b7344001000000
+- `main..typeAssert.0` (.data, 32 B @ `0x141121bf0`): raw (32 B): e0ab18410100000000ac0441010000000100000000000000
+- `main..typeAssert.1` (.data, 32 B @ `0x141121c10`): raw (32 B): e0ab184101000000301e0441010000000100000000000000
+- `main..typeAssert.10` (.data, 32 B @ `0x141121d30`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.11` (.data, 32 B @ `0x141121d50`): raw (32 B): e0ab184101000000b8190441010000000100000000000000
+- `main..typeAssert.12` (.data, 32 B @ `0x141121d70`): raw (32 B): e0ab184101000000b8190441010000000100000000000000
+- `main..typeAssert.13` (.data, 32 B @ `0x141121d90`): raw (32 B): e0ab184101000000201a0441010000000100000000000000
+- `main..typeAssert.14` (.data, 32 B @ `0x141121db0`): raw (32 B): e0ab184101000000b8190441010000000100000000000000
+- `main..typeAssert.16` (.data, 32 B @ `0x141121dd0`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.17` (.data, 32 B @ `0x141121df0`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.18` (.data, 32 B @ `0x141121e10`): raw (32 B): e0ab184101000000201a0441010000000100000000000000
+- `main..typeAssert.19` (.data, 32 B @ `0x141121e30`): raw (32 B): e0ab184101000000301e0441010000000100000000000000
+- `main..typeAssert.2` (.data, 32 B @ `0x141121c30`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.20` (.data, 32 B @ `0x141121e50`): raw (32 B): e0ab184101000000b8190441010000000100000000000000
+- `main..typeAssert.21` (.data, 32 B @ `0x141121e70`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.22` (.data, 32 B @ `0x141121e90`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.23` (.data, 32 B @ `0x141121eb0`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.24` (.data, 32 B @ `0x141121ed0`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.25` (.data, 32 B @ `0x141121ef0`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.26` (.data, 32 B @ `0x141121f10`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.27` (.data, 32 B @ `0x141121f30`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.28` (.data, 32 B @ `0x141121f50`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.29` (.data, 32 B @ `0x141121f70`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.3` (.data, 32 B @ `0x141121c50`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.30` (.data, 32 B @ `0x141121f90`): raw (32 B): e0ab184101000000b8190441010000000100000000000000
+- `main..typeAssert.31` (.data, 32 B @ `0x141121fb0`): raw (32 B): e0ab184101000000201a0441010000000100000000000000
+- `main..typeAssert.32` (.data, 32 B @ `0x141121fd0`): raw (32 B): e0ab184101000000201a0441010000000100000000000000
+- `main..typeAssert.33` (.data, 32 B @ `0x141121ff0`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.34` (.data, 32 B @ `0x141122010`): raw (32 B): e0ab184101000000301e0441010000000100000000000000
+- `main..typeAssert.35` (.data, 32 B @ `0x141122030`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.36` (.data, 32 B @ `0x141122050`): raw (32 B): e0ab184101000000981e0441010000000100000000000000
+- `main..typeAssert.37` (.data, 32 B @ `0x141122070`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.38` (.data, 32 B @ `0x141122090`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.4` (.data, 32 B @ `0x141121c70`): raw (32 B): e0ab18410100000090e40341010000000100000000000000
+- `main..typeAssert.5` (.data, 32 B @ `0x141121c90`): raw (32 B): e0ab184101000000b8190441010000000100000000000000
+- `main..typeAssert.6` (.data, 32 B @ `0x141121cb0`): raw (32 B): e0ab184101000000201a0441010000000100000000000000
+- `main..typeAssert.7` (.data, 32 B @ `0x141121cd0`): raw (32 B): e0ab184101000000b8190441010000000100000000000000
+- `main..typeAssert.8` (.data, 32 B @ `0x141121cf0`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main..typeAssert.9` (.data, 32 B @ `0x141121d10`): raw (32 B): e0ab184101000000a8790441010000000100000000000000
+- `main.aacBands` (.data, 1568 B @ `0x1410d7d00`): raw (1568 B): 000000000000000004000000000000000800000000000000
+- `main.aacBig` (.data, 640 B @ `0x1410d2400`): raw (640 B): 010000000000000001000000000000000200000000000000
+- `main.aacCode` (.data, 544 B @ `0x1411317e0`): []float64 (len=81) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.aacLen` (.data, 288 B @ `0x1411316c0`): []float64 (len=81) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.aacSfCode` (.data, 2496 B @ `0x1410d8500`): raw (2496 B): e8ff0300e6ff0300e7ff0300e5ff0300f5ff0700f1ff0700
+- `main.aacSfLen` (.data, 128 B @ `0x1410d3300`): raw (128 B): 121212121313131313131313131313131313131213121111
+- `main.afAAC` (.data, 16 B @ `0x14118ab20`): (BSS / zero-initialized)
+- `main.afFLAC` (.data, 16 B @ `0x14118ab30`): (BSS / zero-initialized)
+- `main.afMP3` (.data, 16 B @ `0x14118ab10`): (BSS / zero-initialized)
+- `main.afPCM` (.data, 16 B @ `0x14118ab00`): (BSS / zero-initialized)
+- `main.alone` (.data, 8 B @ `0x14111dc80`): u64 = 0x1410cb1c8 (5386318280)
+- `main.ampBend` (.data, 8 B @ `0x14113cea8`): (zero-initialized)
+- `main.ampList` (.data, 32 B @ `0x14113dcd0`): (BSS / zero-initialized)
+- `main.ampNames` (.data, 32 B @ `0x14113dcf0`): (BSS / zero-initialized)
+- `main.ampOnce` (.data, 16 B @ `0x14118a860`): (BSS / zero-initialized)
+- `main.apLen` (.data, 32 B @ `0x1410ced80`): raw (32 B): 8e000000000000006b000000000000007b01000000000000
+- `main.app` (.data, 8 B @ `0x14113cfd0`): (zero-initialized)
+- `main.arpBeats` (.data, 32 B @ `0x1411214d0`): []float64 (len=6) = [1.0, 0.5, 0.333333, 0.25, 0.166667, 0.125]
+- `main.arpDivs` (.data, 32 B @ `0x1411214f0`): []string (len=6) = ['1/4', '1/8', '1/8T', '1/16', '1/16T', '1/32']
+- `main.arpWays` (.data, 32 B @ `0x141121510`): []string (len=6) = ['Off', 'Up', 'Down', 'Up and down', 'As played', 'Random']
+- `main.as` (.data, 768 B @ `0x141140300`): (BSS / zero-initialized)
+- `main.asBands` (.data, 32 B @ `0x141120c10`): []float64 (len=13) = [250.0, 400.0, 630.0, 1000.0, 1600.0, 2500.0, 4000.0, 6000.0, 8000.0, 10000.0, 12000.0, 14000.0, 16000.0]
+- `main.asOne` (.data, 8 B @ `0x14118a630`): (BSS / zero-initialized)
+- `main.asioListAt` (.data, 32 B @ `0x14113dd50`): (BSS / zero-initialized)
+- `main.asioListLok` (.data, 8 B @ `0x14118a578`): (BSS / zero-initialized)
+- `main.asioListed` (.data, 32 B @ `0x14113dd30`): (BSS / zero-initialized)
+- `main.asioNames` (.data, 8 B @ `0x14113cec0`): (zero-initialized)
+- `main.asioPairs` (.data, 8 B @ `0x14113ced8`): (zero-initialized)
+- `main.asioPanel` (.data, 8 B @ `0x14113cee0`): (zero-initialized)
+- `main.asioRates` (.data, 8 B @ `0x14113ced0`): (zero-initialized)
+- `main.asioSizes` (.data, 8 B @ `0x14113cec8`): (zero-initialized)
+- `main.askVS` (.data, 8 B @ `0x14113cfd8`): (zero-initialized)
+- `main.assets` (.data, 8 B @ `0x14111d8c0`): u64 = 0x140ae8d40 (5380148544)
+- `main.assets.files` (.rdata, 10432 B @ `0x140ae8d40`): []float64 (len=16) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.at76fst` (.data, 32 B @ `0x141120e10`): []float64 (len=7) = [4.28, 1.33, 1.0, 0.65, 0.4, 0.363, 0.315]
+- `main.at76slw` (.data, 32 B @ `0x141120e30`): []float64 (len=7) = [0.887, 1.03, 1.0, 0.94, 0.787, 0.686, 0.549]
+- `main.at76x` (.data, 32 B @ `0x141120df0`): []float64 (len=7) = [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0]
+- `main.atB` (.data, 32 B @ `0x141120fd0`): []float64 (len=7) = [0.384, 0.712, 2.37, 0.02, 0.614, 0.718, 2.32]
+- `main.atG` (.data, 32 B @ `0x141121050`): []float64 (len=6) = [0.0943, 1.011, 0.201, 1.006, 0.678, 1.0]
+- `main.auBad` (.data, 16 B @ `0x14113d8b0`): (BSS / zero-initialized)
+- `main.auGen` (.data, 8 B @ `0x14118a620`): (BSS / zero-initialized)
+- `main.auInS` (.data, 16 B @ `0x14113d8a0`): (BSS / zero-initialized)
+- `main.auIns` (.data, 32 B @ `0x14113e070`): (BSS / zero-initialized)
+- `main.auMore` (.data, 4 B @ `0x14118a4f8`): (BSS / zero-initialized)
+- `main.auMove` (.data, 8 B @ `0x14118a628`): (BSS / zero-initialized)
+- `main.auMu` (.data, 8 B @ `0x14118a618`): (BSS / zero-initialized)
+- `main.auOpen` (.data, 64 B @ `0x14113f280`): (BSS / zero-initialized)
+- `main.auOutS` (.data, 16 B @ `0x14113d890`): (BSS / zero-initialized)
+- `main.auOuts` (.data, 32 B @ `0x14113e050`): (BSS / zero-initialized)
+- `main.auSaid` (.data, 4 B @ `0x14118a4f4`): (BSS / zero-initialized)
+- `main.auStatus` (.data, 16 B @ `0x14111ec00`): raw (16 B): a8688140010000001100000000000000
+- `main.auWg` (.data, 16 B @ `0x14118aa70`): (BSS / zero-initialized)
+- `main.audioExt` (.data, 8 B @ `0x14113cee8`): (zero-initialized)
+- `main.audioGo` (.data, 8 B @ `0x14111d848`): u64 = 0x1410caf38 (5386317624)
+- `main.audioInfo` (.data, 8 B @ `0x14111d840`): u64 = 0x1410cb5d8 (5386319320)
+- `main.authRe` (.data, 8 B @ `0x14113d058`): (BSS / zero-initialized)
+- `main.avrt` (.data, 8 B @ `0x14111dce8`): u64 = 0x1411258e8 (5386688744)
+- `main.back` (.data, 8 B @ `0x14113d0a8`): (BSS / zero-initialized)
+- `main.bandSight` (.data, 288 B @ `0x14112fca0`): raw (288 B): 0d0000000000000000000000000000000000000000000000
+- `main.banks` (.data, 64 B @ `0x14113ecc0`): (BSS / zero-initialized)
+- `main.basX` (.data, 32 B @ `0x1411210f0`): []float64 (len=12) = [-66.0, -60.0, -54.0, -48.0, -42.0, -36.0, -30.0, -24.0, -18.0, -12.0, -6.0, 0.0]
+- `main.basY` (.data, 32 B @ `0x141121110`): []float64 (len=12) = [0.0, 0.0, 1.103, 1.201, 2.256, 2.711, 5.747, 6.772, 10.634, 12.819, 16.208, 23.316]
+- `main.beatOpts` (.data, 32 B @ `0x141120c30`): []string (len=11) = ['1/1', '1/2', '1/2T', '1/4.', '1/4', '1/4T', '1/8.', '1/8', '1/8T', '1/16', '1/32']
+- `main.began` (.data, 32 B @ `0x14113df30`): (BSS / zero-initialized)
+- `main.bell560` (.data, 480 B @ `0x1410d8320`): raw (480 B): 9a999999991942405c8fc2f5285c1740cba145b6f3fdec3f
+- `main.bendTab` (.data, 32 B @ `0x14113dd70`): (BSS / zero-initialized)
+- `main.bends` (.data, 288 B @ `0x14113fb20`): (BSS / zero-initialized)
+- `main.bits` (.data, 8 B @ `0x14113cfa0`): (zero-initialized)
+- `main.blAka` (.data, 8 B @ `0x14113cf70`): (zero-initialized)
+- `main.blAmps` (.data, 32 B @ `0x141121670`): []string (len=29) = ['BL-Watt 100', 'BLE800', 'BLE900A', 'BLE900B', 'BLE45', 'Brit Graphic 120', 'Mississippi 5150', 'Jazz J120', 'Bold 88RA', 'Bold 88RB', 'Bold 88RC', 'Caliber 50 Lead', 'Caliber 50 Clean', 'Brit 30', 'XTC Ch. 1 M1', 'XTC Ch. 1 M2', 'XTC Ch. 1 Plexi', 'XTC Ch. 2 Norm', 'XTC Ch. 2 Struct', 'XTC Ch. 3 Plexi', 'XTC Ch. 3 Norm', 'XTC Ch. 3 Struct', 'Classic Bassman', 'M-Dual Rect Ch1', 'M-Dual Rect Ch2', 'M-Dual Rect Ch3', 'Classic Twin', 'Fire Clean', 'Fire Dirty']
+- `main.blBright` (.data, 32 B @ `0x141121790`): []string (len=4) = ['Warm', 'Standard', 'Modern', 'General']
+- `main.blCabs` (.data, 32 B @ `0x141121690`): []string (len=14) = ['2x12 J-Standard', '4x12 M-Groove', '4x12 UK-C Vintage 30', '1x10 UK-C', '1x12 UK-C', '4x12 Brit XXL', '2x12 UK-C', '2x12 Superclean', '4x12 EVH-BL', '4x10 J-Vintage', '8x10 Bass King', '1x12 J-Alnico', '2x12 Seattle SP', '1x12 American Deluxe']
+- `main.blCompand` (.data, 32 B @ `0x141121750`): []string (len=4) = ['Broken Speaker', 'Subtle Clean', 'Dynamic', 'Compressed Gater']
+- `main.blDrums` (.data, 32 B @ `0x141120cb0`): []string (len=31) = ['909', 'nineo', 'phonk', 'phonk', 'jersey', 'jersey', 'drill', 'drill', 'plugg', 'plug', 'hyperpop', 'glassk', 'reggaeton', 'dembow', 'dembow', 'dembow', 'techno', 'warehouse', 'house', 'house', 'edm', 'house', 'trap', 'trap', 'boom', 'boombap', 'lo-fi', 'lofi', 'lofi', 'lofi', 'hip']
+- `main.blFxs` (.data, 32 B @ `0x14113dd90`): (BSS / zero-initialized)
+- `main.blGCabs` (.data, 32 B @ `0x1411216b0`): []string (len=10) = ['Twin Cab', '2x12 UK-C', '1x12 T-Deluxe', '1x12 J-Alnico', '2x12 Superclean', 'Classic Brit', 'Classic American', '8x10 American', 'Cali Cab', 'Vintage Tweed']
+- `main.blHTTP` (.data, 8 B @ `0x14111db98`): u64 = 0x14112a2e0 (5386707680)
+- `main.blLook` (.data, 8 B @ `0x1410cd728`): u64 = 0xee6b2800 (4000000000)
+- `main.blMics` (.data, 32 B @ `0x1411216f0`): []string (len=5) = ['Austrian 414', 'Electro-V 20', 'BL57', 'BL87', 'BL121']
+- `main.blModes` (.data, 32 B @ `0x1411217b0`): []string (len=4) = ['LPF', 'BPF', 'HPF', 'Notch']
+- `main.blPlaces` (.data, 32 B @ `0x141121710`): []string (len=3) = ['On Axis', 'Off Axis', 'Far']
+- `main.blPlayed` (.data, 32 B @ `0x141120c90`): []string (len=74) = ['rock organ', 'organ', 'church', 'church', 'pipe organ', 'church', 'rock guitar', 'dirtg', 'distorted guitar', 'dirtg', 'overdriven', 'dirtg', 'power chord', 'dirtg', 'metal guitar', 'dirtg', 'muted guitar', 'muteg', 'mute', 'muteg', 'electric guitar', 'cleang', 'jazz guitar', 'cleang', 'steel guitar', 'steel', 'acoustic', 'steel', 'ukulele', 'nylon', 'sitar', 'banjo', 'boog bass', 'moogy', 'moog bass', 'moogy', 'boog', 'sawlead', 'moog', 'sawlead'] ... (+34 more)
+- `main.blRatio` (.data, 32 B @ `0x141121730`): []string (len=5) = ['4: 1', '8: 1', '12: 1', '20: 1', 'All']
+- `main.blShapes` (.data, 32 B @ `0x141121770`): []string (len=8) = ['Lowpass', 'Highpass', 'Bandpass', 'Lowshelf', 'Highshelf', 'Peaking', 'Notch', 'Allpass']
+- `main.blSite` (.data, 16 B @ `0x14111eb70`): string = 'https://www.bandlab.com'
+- `main.blSolo` (.data, 32 B @ `0x1411216d0`): []string (len=4) = ['Classic Brit', 'Cali Cab', 'Classic American', 'Vintage Tweed']
+- `main.bodyRe` (.data, 8 B @ `0x14113d060`): (BSS / zero-initialized)
+- `main.breathe` (.data, 8 B @ `0x14111dc88`): u64 = 0x1410cb1d8 (5386318296)
+- `main.breathePlay` (.data, 8 B @ `0x14111dc90`): u64 = 0x1410cb1e0 (5386318304)
+- `main.brightKinds` (.data, 608 B @ `0x1410d5080`): raw (608 B): 000000000088c34037894160e5d0f03f85eb51b81e052740
+- `main.browserArgs` (.data, 32 B @ `0x14113ddb0`): (BSS / zero-initialized)
+- `main.btn` (.data, 4 B @ `0x14118a43c`): (BSS / zero-initialized)
+- `main.c19Inv` (.data, 2912 B @ `0x14118e300`): (BSS / zero-initialized)
+- `main.cAmber` (.data, 4 B @ `0x14118a4cc`): (BSS / zero-initialized)
+- `main.cBar` (.data, 4 B @ `0x14118a47c`): (BSS / zero-initialized)
+- `main.cBlk` (.data, 4 B @ `0x14118a488`): (BSS / zero-initialized)
+- `main.cBlue` (.data, 4 B @ `0x14118a4ac`): (BSS / zero-initialized)
+- `main.cBlueL` (.data, 4 B @ `0x14118a4b0`): (BSS / zero-initialized)
+- `main.cBone` (.data, 4 B @ `0x14118a460`): (BSS / zero-initialized)
+- `main.cBone2` (.data, 4 B @ `0x14118a464`): (BSS / zero-initialized)
+- `main.cBone3` (.data, 4 B @ `0x14118a468`): (BSS / zero-initialized)
+- `main.cCap` (.data, 4 B @ `0x14118a49c`): (BSS / zero-initialized)
+- `main.cCyan` (.data, 4 B @ `0x14118a4b4`): (BSS / zero-initialized)
+- `main.cDim` (.data, 4 B @ `0x14118a4c8`): (BSS / zero-initialized)
+- `main.cEdge` (.data, 4 B @ `0x14118a46c`): (BSS / zero-initialized)
+- `main.cFace` (.data, 4 B @ `0x14118a494`): (BSS / zero-initialized)
+- `main.cFaceOff` (.data, 4 B @ `0x14118a498`): (BSS / zero-initialized)
+- `main.cField` (.data, 4 B @ `0x14118a48c`): (BSS / zero-initialized)
+- `main.cGray` (.data, 4 B @ `0x14118a4dc`): (BSS / zero-initialized)
+- `main.cGray2` (.data, 4 B @ `0x14118a4e0`): (BSS / zero-initialized)
+- `main.cGreen` (.data, 4 B @ `0x14118a4d0`): (BSS / zero-initialized)
+- `main.cGrid` (.data, 4 B @ `0x14118a4e8`): (BSS / zero-initialized)
+- `main.cHeart` (.data, 4 B @ `0x14118a440`): (BSS / zero-initialized)
+- `main.cInk` (.data, 4 B @ `0x14118a470`): (BSS / zero-initialized)
+- `main.cInk2` (.data, 4 B @ `0x14118a474`): (BSS / zero-initialized)
+- `main.cInk3` (.data, 4 B @ `0x14118a478`): (BSS / zero-initialized)
+- `main.cKey` (.data, 4 B @ `0x14118a4d4`): (BSS / zero-initialized)
+- `main.cKey2` (.data, 4 B @ `0x14118a4d8`): (BSS / zero-initialized)
+- `main.cKey2D` (.data, 4 B @ `0x14118a4ec`): (BSS / zero-initialized)
+- `main.cLane` (.data, 4 B @ `0x14118a4a4`): (BSS / zero-initialized)
+- `main.cLane2` (.data, 4 B @ `0x14118a4a8`): (BSS / zero-initialized)
+- `main.cLcd` (.data, 4 B @ `0x14118a4bc`): (BSS / zero-initialized)
+- `main.cLine` (.data, 4 B @ `0x14118a4c0`): (BSS / zero-initialized)
+- `main.cOn` (.data, 4 B @ `0x14118a480`): (BSS / zero-initialized)
+- `main.cOn2` (.data, 4 B @ `0x14118a484`): (BSS / zero-initialized)
+- `main.cOver` (.data, 4 B @ `0x14118a4e4`): (BSS / zero-initialized)
+- `main.cPale` (.data, 4 B @ `0x14118a4c4`): (BSS / zero-initialized)
+- `main.cPink` (.data, 4 B @ `0x14118a45c`): (BSS / zero-initialized)
+- `main.cRaise` (.data, 4 B @ `0x14118a490`): (BSS / zero-initialized)
+- `main.cRed` (.data, 4 B @ `0x14118a4b8`): (BSS / zero-initialized)
+- `main.cThumb` (.data, 4 B @ `0x14118a4a0`): (BSS / zero-initialized)
+- `main.cabMem` (.data, 64 B @ `0x14113eb40`): (BSS / zero-initialized)
+- `main.canSmall` (.data, 8 B @ `0x14111dba0`): u64 = 0x1410cb158 (5386318168)
+- `main.canVisit` (.data, 8 B @ `0x14111dc70`): u64 = 0x1410cb1b8 (5386318264)
+- `main.cfg` (.data, 3712 B @ `0x1411327a0`): (zero-initialized)
+- `main.clipAsk` (.data, 8 B @ `0x14113d090`): (BSS / zero-initialized)
+- `main.clipGet` (.data, 8 B @ `0x14111d810`): u64 = 0x1410cb370 (5386318704)
+- `main.clipSet` (.data, 8 B @ `0x14111d808`): u64 = 0x1410cb280 (5386318464)
+- `main.clipVol` (.data, 96 B @ `0x14112ed00`): raw (96 B): 569a80400100000004000000000000000000000000004ec0
+- `main.cloneFile` (.data, 8 B @ `0x14113cfb0`): (zero-initialized)
+- `main.clsEnum` (.data, 16 B @ `0x14118aa00`): (BSS / zero-initialized)
+- `main.comdlg32` (.data, 8 B @ `0x14111d8e0`): u64 = 0x1411257a8 (5386688424)
+- `main.companders` (.data, 896 B @ `0x1410d3380`): raw (896 B): cdcccccccccc22c0174850fc1873973fc3f5285c8fc2ed3f
+- `main.constMu` (.data, 8 B @ `0x14118a600`): (BSS / zero-initialized)
+- `main.crc16T` (.data, 512 B @ `0x14118c0e0`): (BSS / zero-initialized)
+- `main.crc8T` (.data, 256 B @ `0x14118b840`): (BSS / zero-initialized)
+- `main.credits` (.data, 32 B @ `0x141120bb0`): []string (len=2) = ['Email', 'hello@howiestudio.local']
+- `main.crew` (.data, 96 B @ `0x14113f560`): (BSS / zero-initialized)
+- `main.curs` (.data, 64 B @ `0x14118ae60`): (BSS / zero-initialized)
+- `main.dataAt` (.data, 32 B @ `0x14113e780`): (BSS / zero-initialized)
+- `main.defMu` (.data, 8 B @ `0x14118a5f8`): (BSS / zero-initialized)
+- `main.detKnob` (.data, 96 B @ `0x14112eca0`): raw (96 B): 6fb4804001000000060000000000000000000000000059c0
+- `main.divBeats` (.data, 32 B @ `0x141121430`): []float64 (len=11) = [4.0, 2.0, 1.333333, 1.5, 1.0, 0.666667, 0.75, 0.5, 0.333333, 0.25, 0.125]
+- `main.divNames` (.data, 32 B @ `0x141121410`): []string (len=11) = ['1/1', '1/2', '1/2T', '1/4.', '1/4', '1/4T', '1/8.', '1/8', '1/8T', '1/16', '1/32']
+- `main.dpi` (.data, 8 B @ `0x1410cd708`): u64 = 0x4058000000000000 (4636455816377925632)
+- `main.drawMS` (.data, 8 B @ `0x14118a5d0`): (BSS / zero-initialized)
+- `main.drumKeys` (.data, 64 B @ `0x1410d0d80`): raw (64 B): 31000000000000002e000000000000002a00000000000000
+- `main.drumLetters` (.data, 32 B @ `0x141121610`): []float64 (len=8) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.drvF` (.data, 160 B @ `0x1410d4040`): raw (160 B): 0000000000003e4000000000008046400000000000804f40
+- `main.drvRows` (.data, 8 B @ `0x14113cf30`): (zero-initialized)
+- `main.dwmapi` (.data, 8 B @ `0x14111d900`): u64 = 0x141125828 (5386688552)
+- `main.encodeMF` (.data, 8 B @ `0x14111d858`): u64 = 0x1410cb040 (5386317888)
+- `main.endingSay` (.data, 32 B @ `0x141121570`): []string (len=3) = ['Echoes and reverb fade out after the last clip.', 'Cut dead at the end of the last bar, echoes and all.', 'Ends on the bar, and what still rings goes into the start, so it repeats without a gap.']
+- `main.endings` (.data, 32 B @ `0x141121550`): []string (len=3) = ['Rings out', 'Stops on the bar', 'Loops']
+- `main.eqMap` (.data, 32 B @ `0x141121390`): []float64 (len=7) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.eqTypes` (.data, 32 B @ `0x141121370`): []string (len=7) = ['Bell', 'Low shelf', 'High shelf', 'Low cut', 'High cut', 'Band', 'Notch']
+- `main.errDry` (.data, 208 B @ `0x14111ec20`): raw (208 B): d8610c4101000000e0ec1141010000005420824001000000
+- `main.errEmpty` (.data, 16 B @ `0x14111eb80`): raw (16 B): d8610c410100000050ec114101000000
+- `main.errGone` (.data, 16 B @ `0x14111eb40`): raw (16 B): d8610c410100000030ec114101000000
+- `main.errHalt` (.data, 16 B @ `0x14111ebe0`): raw (16 B): d8610c4101000000b0ec114101000000
+- `main.errLogin` (.data, 16 B @ `0x14111eba0`): raw (16 B): d8610c410100000070ec114101000000
+- `main.errMove` (.data, 16 B @ `0x14111ec10`): raw (16 B): d8610c4101000000d0ec114101000000
+- `main.errNewer` (.data, 16 B @ `0x14111eb60`): raw (16 B): d8610c410100000040ec114101000000
+- `main.errOgg` (.data, 16 B @ `0x14111ebf0`): raw (16 B): d8610c4101000000c0ec114101000000
+- `main.errSlow` (.data, 16 B @ `0x14111eb90`): raw (16 B): d8610c410100000060ec114101000000
+- `main.errSong` (.data, 16 B @ `0x14111ebb0`): raw (16 B): d8610c410100000080ec114101000000
+- `main.errStudio` (.data, 16 B @ `0x14111ebc0`): raw (16 B): d8610c410100000090ec114101000000
+- `main.evq` (.data, 32 B @ `0x14113de90`): (BSS / zero-initialized)
+- `main.ex` (.data, 64 B @ `0x1410d0280`): raw (64 B): 000000000000000000000000000000000100000000000000
+- `main.exK` (.data, 416 B @ `0x1410cf520`): raw (416 B): d7a3703d0ad70b40aaf1d24d6210b83fb1e1e995b20cb13f
+- `main.extras` (.data, 1 B @ `0x1410cd564`): raw (1 B): 01
+- `main.f6o` (.data, 32 B @ `0x1411211b0`): []float64 (len=22) = [0.0028, 0.0052, 0.0099, 0.0195, 0.0377, 0.0669, 0.1163, 0.197, 0.335, 0.56, 0.883, 1.362, 2.07, 3.107, 4.59, 6.75]
+- `main.f6x` (.data, 32 B @ `0x141121190`): []float64 (len=22) = [-30.0, -27.0, -24.0, -21.0, -18.0, -15.0, -12.0, -9.0, -6.0, -3.0, 0.0, 3.0, 6.0, 9.0, 12.0, 15.0]
+- `main.faces` (.data, 8 B @ `0x14113cfc0`): (zero-initialized)
+- `main.fallBLK` (.data, 8 B @ `0x14118a590`): (BSS / zero-initialized)
+- `main.farmShape` (.data, 8 B @ `0x14113d080`): (BSS / zero-initialized)
+- `main.farmZone` (.data, 8 B @ `0x14113d078`): (BSS / zero-initialized)
+- `main.fbCtl` (.data, 96 B @ `0x14113f4a0`): (BSS / zero-initialized)
+- `main.fdnLen` (.data, 64 B @ `0x1410d0d00`): raw (64 B): 0000000000649640000000000004994000000000002c9d40
+- `main.fetRatio` (.data, 1504 B @ `0x1410d1e20`): raw (1504 B): 8fc2f5285c0f21c08b6ce7fba9f1ea3f00000000000020c0
+- `main.ffts` (.data, 64 B @ `0x14113ebc0`): (BSS / zero-initialized)
+- `main.flHigh` (.data, 32 B @ `0x141121310`): []float64 (len=20) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.flIdx` (.data, 8 B @ `0x14113cf38`): (zero-initialized)
+- `main.flIdxMu` (.data, 8 B @ `0x14118a588`): (BSS / zero-initialized)
+- `main.flKeys` (.data, 32 B @ `0x141121330`): []string (len=35) = ['Z to / and S to ;', 'Play the lower octave', 'Q to ] and 2 to =', 'Play the octave above', 'PgDn / PgUp', 'Octave down / up', 'Ctrl+T', 'Letters play notes, or are shortcuts', 'F5', 'The song', 'F6', 'Steps, pads or keys', 'F7', 'Notes (piano roll)', 'F8', 'Add a track', 'F9', 'Mixer', 'Space', 'Play / stop and go back', 'Ctrl+Space', 'Pause right here', 'L', 'Go round this part / whole song', 'R', 'Record / stop recording', 'Ctrl+M', 'Metronome', 'Ctrl+H', 'Stop every sound', 'S', 'Slice at playhead', 'E / X', 'Effects / mixer', 'Click']
+- `main.flLow` (.data, 32 B @ `0x1411212f0`): []float64 (len=17) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.flQuiet` (.data, 32 B @ `0x1411212d0`): []string (len=18) = ['wave candy', 'db meter', 'spectroman', 'peak controller', 'big clock', 'notebook', 'zgameeditor', 'formula controller', 'x-y', 'led', 'html', 'edison', 'fruity center', 'control surface', 'keyboard controller', 'send', 'envelope controller', 'phase plant view']
+- `main.flSounds` (.data, 32 B @ `0x1411212b0`): []string (len=67) = ['808', 'sub8', 'sub', 'clean8', 'reese', 'reese', 'slap', 'slap', 'acid', 'acid', '303', 'acid', 'bass', 'fatb', 'rhodes', 'tines', 'epiano', 'tines', 'e-piano', 'tines', 'e piano', 'tines', 'wurl', 'reeds', 'clav', 'clav', 'organ', 'organ', 'piano', 'piano', 'keys', 'piano', 'keyz', 'piano', 'music box', 'musicb', 'celest', 'celesta', 'glock', 'celesta'] ... (+27 more)
+- `main.flWhite` (.data, 64 B @ `0x14112a1e0`): []float64 (len=10) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.fontB` (.data, 8 B @ `0x14113cf90`): (zero-initialized)
+- `main.fontM` (.data, 8 B @ `0x14113cf88`): (zero-initialized)
+- `main.fontMu` (.data, 8 B @ `0x14118a598`): (BSS / zero-initialized)
+- `main.fontR` (.data, 8 B @ `0x14113cf80`): (zero-initialized)
+- `main.fontsIn` (.data, 8 B @ `0x14113cf58`): (zero-initialized)
+- `main.forStore` (.data, 1 B @ `0x14118a3ce`): (BSS / zero-initialized)
+- `main.forgetMore` (.data, 8 B @ `0x14111dc68`): u64 = 0x1410cb1b0 (5386318256)
+- `main.fxByID` (.data, 8 B @ `0x14113cf60`): (zero-initialized)
+- `main.fxCats` (.data, 32 B @ `0x141121350`): []string (len=14) = ['CWE rack', 'EQ', 'Dynamics', 'Drive', 'Amps', 'Modulation', 'Delay', 'Reverb', 'Voice & pitch', 'Stereo', 'Repair', 'Creative', 'One knob', 'My plugins']
+- `main.fxDefs` (.data, 32 B @ `0x14113ddf0`): (BSS / zero-initialized)
+- `main.fxGuess` (.data, 32 B @ `0x1411218f0`): []string (len=63) = ['autopitch', 'tune', 'tuner', 'tune', 'deess', 'deess', 'denois', 'denoise', 'noisegate', 'gate', 'gate', 'gate', 'expander', 'expander', 'limit', 'limiter', 'multiband', 'multiband', 'optic', 'opto', '2a', 'opto', '76', 'fet', 'comp', 'comp', 'graphic', 'tenband', 'visual', 'curveeq', 'parametric', 'curveeq', '3band', 'eq3', 'eq3', 'eq3', 'eq', 'curveeq', 'pingpong', 'delay'] ... (+23 more)
+- `main.fxPics` (.data, 8 B @ `0x14113cf68`): (zero-initialized)
+- `main.fxShapes` (.data, 32 B @ `0x141121650`): []float64 (len=8) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.g560q` (.data, 32 B @ `0x141121170`): []float64 (len=7) = [0.28, 0.283, 0.286, 0.294, 0.337, 0.451, 1.0]
+- `main.g560x` (.data, 32 B @ `0x141121130`): []float64 (len=7) = [0.0, 1.0, 2.0, 3.0, 6.0, 9.0, 12.0]
+- `main.g560y` (.data, 32 B @ `0x141121150`): []float64 (len=7) = [0.0, 0.0212, 0.0438, 0.0676, 0.158, 0.334, 1.0]
+- `main.ga2ax` (.data, 32 B @ `0x141120ef0`): []float64 (len=12) = [0.0, 18.64, 28.4, 31.32, 33.48, 35.96, 38.72, 42.96, 49.52, 59.72, 75.52, 100.0]
+- `main.ga2ay` (.data, 32 B @ `0x141120f10`): []float64 (len=12) = [-60.0, -21.19, -5.23, -1.14, 1.23, 4.0, 7.04, 10.95, 16.47, 24.48, 31.94, 38.8]
+- `main.gdi32` (.data, 8 B @ `0x14111d8d0`): u64 = 0x141125768 (5386688360)
+- `main.geParts` (.data, 1888 B @ `0x1410d4920`): raw (1888 B): 97e3a57c00820d3f594561128c55f33ed7a3703d8acea440
+- `main.glSlope` (.data, 32 B @ `0x14113de30`): (BSS / zero-initialized)
+- `main.glWin` (.data, 32 B @ `0x14113de10`): (BSS / zero-initialized)
+- `main.gmDrums` (.data, 8 B @ `0x14113cf50`): (zero-initialized)
+- `main.gmSound` (.data, 32 B @ `0x141121590`): []float64 (len=63) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.guitarCabs` (.data, 8 B @ `0x14113cf18`): (zero-initialized)
+- `main.hBlk` (.data, 256 B @ `0x1410d6080`): raw (256 B): 000000000000000000000000000000000100000000000000
+- `main.hCbp` (.data, 64 B @ `0x1410cfb20`): raw (64 B): 0010010204082003050a0c0f2f070b0d0e06091f23252a2c
+- `main.hCbpAt` (.data, 384 B @ `0x14118bdc0`): (BSS / zero-initialized)
+- `main.hMF` (.data, 96 B @ `0x1410d1200`): raw (96 B): 333300007b140000821f00008c2e000034120000421d0000
+- `main.hPos` (.data, 48 B @ `0x1410cdd00`): raw (48 B): 000200020201020100020002020102010103030404050506
+- `main.hRunB` (.data, 1824 B @ `0x141130640`): []float64 (len=2) = [0.0, 0.0]
+- `main.hRunL` (.data, 192 B @ `0x141130580`): raw (192 B): 7dd50c410100000002000000000000000200000000000000
+- `main.hTokB` (.data, 288 B @ `0x1410d72e0`): raw (288 B): 010000000501000007040100070605030706050307060504
+- `main.hTokCB` (.data, 32 B @ `0x1410ce430`): raw (32 B): 010000000701000004060100030302050203020000000000
+- `main.hTokCL` (.data, 32 B @ `0x1410ce410`): raw (32 B): 020000000601000006060300060707060608080700000000
+- `main.hTokL` (.data, 288 B @ `0x1410d71c0`): raw (288 B): 010000000602000008060300090807050a0908060b0a0907
+- `main.hV` (.data, 2912 B @ `0x1410d1260`): raw (2912 B): 0a000000100000000d0000000b000000120000000e000000
+- `main.hZerB` (.data, 1120 B @ `0x141132340`): []float64 (len=16) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.hZerCB` (.data, 96 B @ `0x14112dac0`): []float64 (len=4) = [0.0, 0.0, 0.0, 0.0]
+- `main.hZerCL` (.data, 96 B @ `0x14112da60`): []float64 (len=4) = [0.0, 0.0, 0.0, 0.0]
+- `main.hZerL` (.data, 384 B @ `0x1411321c0`): []float64 (len=16) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.hZig` (.data, 16 B @ `0x1410cdcf0`): raw (16 B): 0001040805020306090c0d0a070b0e0f
+- `main.hallLen` (.data, 64 B @ `0x1410d0d40`): raw (64 B): 00000000003c96400000000000bc98400000000000f49b40
+- `main.haloCols` (.data, 8 B @ `0x14113cf98`): (zero-initialized)
+- `main.haloSight` (.data, 160 B @ `0x14112fc00`): raw (160 B): 0c0000000000000000000000000000000000000000000000
+- `main.hanns` (.data, 64 B @ `0x14113ec00`): (BSS / zero-initialized)
+- `main.harmVs` (.data, 32 B @ `0x141121490`): []float64 (len=6) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.hasFMA` (.data, 1 B @ `0x14118a3c9`): (BSS / zero-initialized)
+- `main.hb` (.data, 128 B @ `0x14118b0a0`): (BSS / zero-initialized)
+- `main.hdW` (.data, 8 B @ `0x1410cd730`): u64 = 0x4071000000000000 (4643492690795692032)
+- `main.helperText` (.data, 8 B @ `0x14113d050`): (BSS / zero-initialized)
+- `main.hf2a` (.data, 32 B @ `0x141120f50`): []float64 (len=6) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.hf2ax` (.data, 32 B @ `0x141120f30`): []float64 (len=5) = [0.0, 25.0, 50.0, 75.0, 100.0]
+- `main.hissMem` (.data, 32 B @ `0x14113df90`): (BSS / zero-initialized)
+- `main.hovAmt` (.data, 8 B @ `0x14118a610`): (BSS / zero-initialized)
+- `main.hs` (.data, 64 B @ `0x14118af60`): (BSS / zero-initialized)
+- `main.hwnd` (.data, 8 B @ `0x14118a5b0`): (BSS / zero-initialized)
+- `main.iidCapture` (.data, 16 B @ `0x14118aa50`): (BSS / zero-initialized)
+- `main.iidClient` (.data, 16 B @ `0x14118aa20`): (BSS / zero-initialized)
+- `main.iidEnum` (.data, 16 B @ `0x14118aa10`): (BSS / zero-initialized)
+- `main.iidRender` (.data, 16 B @ `0x14118aa30`): (BSS / zero-initialized)
+- `main.iidVolume` (.data, 16 B @ `0x14118aa40`): (BSS / zero-initialized)
+- `main.in76x` (.data, 32 B @ `0x141120d70`): []float64 (len=16) = [-60.0, -52.0, -44.0, -36.0, -32.0, -30.0, -28.0, -24.0, -19.2, -16.0, -14.4, -12.0, -9.6, -8.0, -4.0, 0.0]
+- `main.in76y` (.data, 32 B @ `0x141120d90`): []float64 (len=16) = [-20.0, -11.68, -6.51, -1.24, 3.84, 6.34, 8.73, 12.2, 18.05, 20.92, 22.05, 24.7, 26.9, 29.15, 30.81, 31.03]
+- `main.inPump` (.data, 1 B @ `0x14118a3cb`): (BSS / zero-initialized)
+- `main.instant` (.data, 1 B @ `0x14118a3d0`): (BSS / zero-initialized)
+- `main.isLight` (.data, 1 B @ `0x14118a3cf`): (BSS / zero-initialized)
+- `main.jamBy` (.data, 8 B @ `0x1410cd6f0`): u64 = 0x15e (350)
+- `main.jamID` (.data, 8 B @ `0x14113cf28`): (zero-initialized)
+- `main.jamOn` (.data, 1 B @ `0x1410cd560`): raw (1 B): 01
+- `main.jamURL` (.data, 16 B @ `0x14111eb50`): string = ''
+- `main.keepFile` (.data, 8 B @ `0x14113cff8`): (zero-initialized)
+- `main.keepsMixes` (.data, 1 B @ `0x1410cd563`): raw (1 B): 01
+- `main.kern` (.data, 8 B @ `0x14111db68`): u64 = 0x141125848 (5386688584)
+- `main.kernel32` (.data, 8 B @ `0x14111d8d8`): u64 = 0x141125788 (5386688392)
+- `main.kindUses` (.data, 8 B @ `0x14113cfc8`): (zero-initialized)
+- `main.kitFor` (.data, 8 B @ `0x14113d010`): (BSS / zero-initialized)
+- `main.kitKinds` (.data, 32 B @ `0x141121b30`): []float64 (len=13) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.knead` (.data, 64 B @ `0x14113ec80`): (BSS / zero-initialized)
+- `main.knobEvery` (.data, 8 B @ `0x14113cf40`): (zero-initialized)
+- `main.lastBtn` (.data, 8 B @ `0x14118a5c8`): (BSS / zero-initialized)
+- `main.lastHit` (.data, 32 B @ `0x14113deb0`): (BSS / zero-initialized)
+- `main.lastPos` (.data, 8 B @ `0x14118a5c0`): (BSS / zero-initialized)
+- `main.lateOn` (.data, 1 B @ `0x14118a3ca`): (BSS / zero-initialized)
+- `main.latestURL` (.data, 16 B @ `0x14113d880`): (BSS / zero-initialized)
+- `main.levX` (.data, 32 B @ `0x141121ab0`): []float64 (len=17) = [-6.0, -3.0, 0.0, 2.0, 7.0, 12.0, 17.0, 22.0, 27.0, 32.0, 37.0, 47.0, 57.0, 67.0, 77.0, 87.0]
+- `main.levY` (.data, 3456 B @ `0x14112db20`): []float64 (len=17) = [0.0, 0.0, 0.4, 1.0, 2.5, 4.1, 5.9, 7.7, 9.6, 11.5, 13.5, 17.7, 21.9, 26.3, 30.7, 35.2]
+- `main.libMem` (.data, 16 B @ `0x14113d840`): (BSS / zero-initialized)
+- `main.localAt` (.data, 16 B @ `0x14113d850`): (BSS / zero-initialized)
+- `main.logoFont` (.data, 8 B @ `0x14113cfa8`): (zero-initialized)
+- `main.look0` (.data, 8 B @ `0x14113d098`): (BSS / zero-initialized)
+- `main.lookBy` (.data, 8 B @ `0x14113cfb8`): (zero-initialized)
+- `main.lookFor` (.data, 8 B @ `0x14113cf78`): (zero-initialized)
+- `main.looks` (.data, 32 B @ `0x141121530`): []float64 (len=17) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.loops` (.data, 32 B @ `0x14113de70`): (BSS / zero-initialized)
+- `main.mEdge` (.data, 224 B @ `0x14118b760`): (BSS / zero-initialized)
+- `main.macBufs` (.data, 32 B @ `0x14113dd10`): (BSS / zero-initialized)
+- `main.makeSmall` (.data, 8 B @ `0x14113d000`): (BSS / zero-initialized)
+- `main.mapBands` (.data, 576 B @ `0x1410d0dc0`): raw (576 B): 0000000000405f400000000000406f400000000000407f40
+- `main.mapEnds` (.data, 2912 B @ `0x1410d27a0`): raw (2912 B): 000000000000000000000000000014400000000000002440
+- `main.mapMem` (.data, 64 B @ `0x14113f140`): (BSS / zero-initialized)
+- `main.mfAudio` (.data, 16 B @ `0x14118aaf0`): (BSS / zero-initialized)
+- `main.mfErr` (.data, 16 B @ `0x14113d8c0`): (BSS / zero-initialized)
+- `main.mfOnce` (.data, 16 B @ `0x14118a880`): (BSS / zero-initialized)
+- `main.mfplat` (.data, 8 B @ `0x14111dcf8`): u64 = 0x141125908 (5386688776)
+- `main.mfrw` (.data, 8 B @ `0x14111dd00`): u64 = 0x141125928 (5386688808)
+- `main.micBad` (.data, 8 B @ `0x14111d850`): u64 = 0x1410cafb0 (5386317744)
+- `main.micCabNames` (.data, 32 B @ `0x141120cf0`): []string (len=14) = ['2x12 Standard', '4x12 Groove', '4x12 London 30', '1x10 London', '1x12 London', '4x12 Brit XXL', '2x12 London', '2x12 Squeaky Clean', '4x12 Eddie', '4x10 Vintage', '8x10 Bass King', '1x12 Nico', '2x12 Seattle', '1x12 American']
+- `main.micCabs` (.data, 8 B @ `0x14113cf10`): (zero-initialized)
+- `main.micFirst` (.data, 8 B @ `0x14111d868`): u64 = 0x1410cb118 (5386318104)
+- `main.micNames` (.data, 32 B @ `0x141120cd0`): []string (len=5) = ['Studio condenser', 'Fat dynamic', 'Stage dynamic', 'Vintage condenser', 'Ribbon']
+- `main.mixEq` (.data, 96 B @ `0x14113f440`): (BSS / zero-initialized)
+- `main.mixMaking` (.data, 8 B @ `0x14118a608`): (BSS / zero-initialized)
+- `main.mouse` (.data, 8 B @ `0x14118a5b8`): (BSS / zero-initialized)
+- `main.mozCurs` (.data, 8 B @ `0x14113cfe0`): (zero-initialized)
+- `main.mozTip` (.data, 32 B @ `0x141120d50`): []string (len=15) = ['#.........', '##........', '#o#.......', '#oo#......', '#ooo#.....', '#oooo#....', '#ooooo#...', '#oooooo#..', '#ooooooo#.', '#oooooooo#', '#ooooo####', '#oo#oo#...', '#o#.#oo#..', '##..#oo#..', '#....##...']
+- `main.mstCtls` (.data, 32 B @ `0x1411215b0`): []float64 (len=6) = [0.0, 0.0, 0.0, 0.0, 0.0, 100.0]
+- `main.mstStyles` (.data, 32 B @ `0x141121290`): []float64 (len=8) = [0.0, 0.0, 0.0, 0.0, 0.8, 0.0, 1.0, 0.15]
+- `main.mtAvg` (.data, 16 B @ `0x14118aac0`): (BSS / zero-initialized)
+- `main.mtBits` (.data, 16 B @ `0x14118aae0`): (BSS / zero-initialized)
+- `main.mtBlock` (.data, 16 B @ `0x14118aad0`): (BSS / zero-initialized)
+- `main.mtCh` (.data, 16 B @ `0x14118aaa0`): (BSS / zero-initialized)
+- `main.mtMajor` (.data, 16 B @ `0x14118aa80`): (BSS / zero-initialized)
+- `main.mtRate` (.data, 16 B @ `0x14118aab0`): (BSS / zero-initialized)
+- `main.mtSub` (.data, 16 B @ `0x14118aa90`): (BSS / zero-initialized)
+- `main.mySounds` (.data, 64 B @ `0x14113ec40`): (BSS / zero-initialized)
+- `main.nameBPM` (.data, 8 B @ `0x14113ceb0`): (zero-initialized)
+- `main.nameKey` (.data, 8 B @ `0x14113ceb8`): (zero-initialized)
+- `main.newKinds` (.data, 32 B @ `0x1411214b0`): []string (len=5) = ['Voice', 'Record, tune and add effects', 'mic', 'Instrument', 'Keys, 808s, strings, synths']
+- `main.news` (.data, 32 B @ `0x141121b10`): []string (len=4) = ['Automation for the master: press the automation button and the master has its own line under your tracks, for the volume, the pan and every effect on it', "The mastering knobs can be automated too: intensity, lows, mids, highs, width and loudness. Right click one for Automate this, or pick it on the master's line", 'Master tracks you made yourself: you can draw on their automation lines now', 'Automation on buses and on the master is right on time now, also with autotune and other heavy effects on']
+- `main.noteNames` (.data, 32 B @ `0x1411213b0`): []string (len=12) = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B']
+- `main.numRe` (.data, 8 B @ `0x14113cef0`): (zero-initialized)
+- `main.ole32` (.data, 8 B @ `0x14111d8f0`): u64 = 0x1411257e8 (5386688488)
+- `main.ole32a` (.data, 8 B @ `0x14111d870`): u64 = 0x141125708 (5386688264)
+- `main.onApple` (.data, 8 B @ `0x14111dc78`): u64 = 0x1410cb1c0 (5386318272)
+- `main.onMac` (.data, 1 B @ `0x14118a3c8`): (BSS / zero-initialized)
+- `main.openExe` (.data, 8 B @ `0x14113d0c8`): (BSS / zero-initialized)
+- `main.openLink` (.data, 0 B @ `0x14111d800`): raw (0 B): c0b60c410100000080b20c410100000070b30c4101000000
+- `main.openVisit` (.data, 8 B @ `0x14111dc60`): u64 = 0x1410cb1d0 (5386318288)
+- `main.organBars` (.data, 32 B @ `0x141121990`): []float64 (len=6) = [1.0, 1.0, 2.0, 0.75, 3.0, 0.5]
+- `main.osLoss` (.data, 160 B @ `0x14118b540`): (BSS / zero-initialized)
+- `main.ours` (.data, 1 B @ `0x14118a3cd`): (BSS / zero-initialized)
+- `main.out76x` (.data, 32 B @ `0x141120db0`): []float64 (len=14) = [-60.0, -52.0, -44.0, -36.0, -32.0, -28.0, -24.0, -20.0, -18.0, -16.0, -12.0, -8.0, -4.0, 0.0]
+- `main.out76y` (.data, 32 B @ `0x141120dd0`): []float64 (len=14) = [-61.5, -51.06, -40.69, -31.69, -20.83, -12.93, -7.34, -2.27, 0.0, 2.85, 7.17, 10.41, 12.18, 12.47]
+- `main.overUs` (.data, 1 B @ `0x14118a3cc`): (BSS / zero-initialized)
+- `main.pAdjust` (.data, 8 B @ `0x14111dc38`): u64 = 0x141126db8 (5386694072)
+- `main.pAdjustOld` (.data, 8 B @ `0x14111dc40`): u64 = 0x141126de0 (5386694112)
+- `main.pAsyncKey` (.data, 8 B @ `0x14111da70`): u64 = 0x141126570 (5386691952)
+- `main.pAvSet` (.data, 8 B @ `0x14111dcf0`): u64 = 0x141126f48 (5386694472)
+- `main.pBeginPaint` (.data, 8 B @ `0x14111d948`): u64 = 0x141125f80 (5386690432)
+- `main.pBitBlt` (.data, 8 B @ `0x14111db20`): u64 = 0x1411268e0 (5386692832)
+- `main.pBrowse` (.data, 8 B @ `0x14111dab8`): u64 = 0x1411266d8 (5386692312)
+- `main.pBrush` (.data, 8 B @ `0x14111dae8`): u64 = 0x1411267c8 (5386692552)
+- `main.pClassName` (.data, 8 B @ `0x14111dc30`): u64 = 0x141126d90 (5386694032)
+- `main.pCloseClip` (.data, 8 B @ `0x14111d9e0`): u64 = 0x141126278 (5386691192)
+- `main.pCloseH` (.data, 8 B @ `0x14111dce0`): u64 = 0x141126ef8 (5386694392)
+- `main.pClsid` (.data, 8 B @ `0x14111d878`): u64 = 0x141125d00 (5386689792)
+- `main.pCoCreate` (.data, 8 B @ `0x14111dcb8`): u64 = 0x141126e30 (5386694192)
+- `main.pCoInit` (.data, 8 B @ `0x14111dac8`): u64 = 0x141126728 (5386692392)
+- `main.pCoInitEx` (.data, 8 B @ `0x14111d8b0`): u64 = 0x141125df0 (5386690032)
+- `main.pCoMake` (.data, 8 B @ `0x14111d880`): u64 = 0x141125d28 (5386689832)
+- `main.pCoTaskFree` (.data, 8 B @ `0x14111dad0`): u64 = 0x141126750 (5386692432)
+- `main.pCoUninit` (.data, 8 B @ `0x14111dcc0`): u64 = 0x141126e58 (5386694232)
+- `main.pCoUninitA` (.data, 8 B @ `0x14111d8b8`): u64 = 0x141125e18 (5386690072)
+- `main.pCreateWindow` (.data, 8 B @ `0x14111d910`): u64 = 0x141125e68 (5386690152)
+- `main.pCurThread` (.data, 8 B @ `0x14111db30`): u64 = 0x141126930 (5386692912)
+- `main.pCursorAt` (.data, 8 B @ `0x14111da78`): u64 = 0x141126598 (5386691992)
+- `main.pDIB` (.data, 8 B @ `0x14111db08`): u64 = 0x141126868 (5386692712)
+- `main.pDefProc` (.data, 8 B @ `0x14111d918`): u64 = 0x141125e90 (5386690192)
+- `main.pDelObj` (.data, 8 B @ `0x14111db18`): u64 = 0x1411268b8 (5386692792)
+- `main.pDeskA` (.data, 8 B @ `0x14111d8a8`): u64 = 0x141125dc8 (5386689992)
+- `main.pDestroy` (.data, 8 B @ `0x14111d9a0`): u64 = 0x141126138 (5386690872)
+- `main.pDispA` (.data, 8 B @ `0x14111d8a0`): u64 = 0x141125da0 (5386689952)
+- `main.pDispatch` (.data, 8 B @ `0x14111d930`): u64 = 0x141125f08 (5386690312)
+- `main.pDpiCtx` (.data, 8 B @ `0x14111d9b0`): u64 = 0x141126188 (5386690952)
+- `main.pDpiFor` (.data, 8 B @ `0x14111d9c0`): u64 = 0x1411261d8 (5386691032)
+- `main.pDpiOld` (.data, 8 B @ `0x14111d9b8`): u64 = 0x1411261b0 (5386690992)
+- `main.pDragAccept` (.data, 8 B @ `0x14111da88`): u64 = 0x1411265e8 (5386692072)
+- `main.pDragFinish` (.data, 8 B @ `0x14111daa0`): u64 = 0x141126660 (5386692192)
+- `main.pDragPoint` (.data, 8 B @ `0x14111da98`): u64 = 0x141126638 (5386692152)
+- `main.pDragQuery` (.data, 8 B @ `0x14111da90`): u64 = 0x141126610 (5386692112)
+- `main.pDropDC` (.data, 8 B @ `0x14111db00`): u64 = 0x141126840 (5386692672)
+- `main.pDwmAttr` (.data, 8 B @ `0x14111daf0`): u64 = 0x1411267f0 (5386692592)
+- `main.pDwmFlush` (.data, 8 B @ `0x14111dae0`): u64 = 0x1411267a0 (5386692512)
+- `main.pEmptyClip` (.data, 8 B @ `0x14111d9e8`): u64 = 0x1411262a0 (5386691232)
+- `main.pEndNow` (.data, 8 B @ `0x14111dbd0`): u64 = 0x141126bb0 (5386693552)
+- `main.pEndPaint` (.data, 8 B @ `0x14111d950`): u64 = 0x141125fa8 (5386690472)
+- `main.pErrMode` (.data, 8 B @ `0x14111dc00`): u64 = 0x141126ca0 (5386693792)
+- `main.pEvent` (.data, 8 B @ `0x14111dcd0`): u64 = 0x141126ea8 (5386694312)
+- `main.pEventNew` (.data, 8 B @ `0x14111dbb8`): u64 = 0x141126b38 (5386693432)
+- `main.pEventSet` (.data, 8 B @ `0x14111dbc0`): u64 = 0x141126b60 (5386693472)
+- `main.pExecState` (.data, 8 B @ `0x14111da48`): u64 = 0x1411264a8 (5386691752)
+- `main.pForeground` (.data, 8 B @ `0x14111dc18`): u64 = 0x141126d18 (5386693912)
+- `main.pGAlloc` (.data, 8 B @ `0x14111da28`): u64 = 0x1411263e0 (5386691552)
+- `main.pGLock` (.data, 8 B @ `0x14111da30`): u64 = 0x141126408 (5386691592)
+- `main.pGUnlock` (.data, 8 B @ `0x14111da38`): u64 = 0x141126430 (5386691632)
+- `main.pGdiFlush` (.data, 8 B @ `0x14111db28`): u64 = 0x141126908 (5386692872)
+- `main.pGetClientRect` (.data, 8 B @ `0x14111d958`): u64 = 0x141125fd0 (5386690512)
+- `main.pGetClip` (.data, 8 B @ `0x14111d9f0`): u64 = 0x1411262c8 (5386691272)
+- `main.pGetDC` (.data, 8 B @ `0x14111d938`): u64 = 0x141125f30 (5386690352)
+- `main.pGetKeyState` (.data, 8 B @ `0x14111d970`): u64 = 0x141126048 (5386690632)
+- `main.pGetModule` (.data, 8 B @ `0x14111da40`): u64 = 0x141126480 (5386691712)
+- `main.pGetMsg` (.data, 8 B @ `0x14111db80`): u64 = 0x141126a70 (5386693232)
+- `main.pGetPixel` (.data, 8 B @ `0x14111da20`): u64 = 0x1411263b8 (5386691512)
+- `main.pIsIconic` (.data, 8 B @ `0x14111da10`): u64 = 0x141126368 (5386691432)
+- `main.pKnownFolder` (.data, 8 B @ `0x14111dab0`): u64 = 0x1411266b0 (5386692272)
+- `main.pLibLoad` (.data, 8 B @ `0x14111dbd8`): u64 = 0x141126bd8 (5386693592)
+- `main.pLoadCursor` (.data, 8 B @ `0x14111d978`): u64 = 0x141126070 (5386690672)
+- `main.pLoadIcon` (.data, 8 B @ `0x14111d988`): u64 = 0x1411260c0 (5386690752)
+- `main.pMFBuf` (.data, 8 B @ `0x14111dd20`): u64 = 0x141126fe8 (5386694632)
+- `main.pMFReader` (.data, 8 B @ `0x14111dd28`): u64 = 0x141127010 (5386694672)
+- `main.pMFSample` (.data, 8 B @ `0x14111dd18`): u64 = 0x141126fc0 (5386694592)
+- `main.pMFStart` (.data, 8 B @ `0x14111dd08`): u64 = 0x141126f70 (5386694512)
+- `main.pMFType` (.data, 8 B @ `0x14111dd10`): u64 = 0x141126f98 (5386694552)
+- `main.pMFWriter` (.data, 8 B @ `0x14111dd30`): u64 = 0x141127038 (5386694712)
+- `main.pMMCSS` (.data, 8 B @ `0x14111dc50`): u64 = 0x141126f20 (5386694432)
+- `main.pMapNew` (.data, 8 B @ `0x14111dba8`): u64 = 0x141126ae8 (5386693352)
+- `main.pMapView` (.data, 8 B @ `0x14111dbb0`): u64 = 0x141126b10 (5386693392)
+- `main.pMemDC` (.data, 8 B @ `0x14111daf8`): u64 = 0x141126818 (5386692632)
+- `main.pMidiClose` (.data, 8 B @ `0x14111db58`): u64 = 0x1411269f8 (5386693112)
+- `main.pMidiNum` (.data, 8 B @ `0x14111db40`): u64 = 0x141126980 (5386692992)
+- `main.pMidiOpen` (.data, 8 B @ `0x14111db48`): u64 = 0x1411269a8 (5386693032)
+- `main.pMidiReset` (.data, 8 B @ `0x14111db60`): u64 = 0x141126a20 (5386693152)
+- `main.pMidiStart` (.data, 8 B @ `0x14111db50`): u64 = 0x1411269d0 (5386693072)
+- `main.pMoveMem` (.data, 8 B @ `0x14111da50`): u64 = 0x1411264d0 (5386691792)
+- `main.pMsgBox` (.data, 8 B @ `0x14111d9a8`): u64 = 0x141126160 (5386690912)
+- `main.pMsgFilter` (.data, 8 B @ `0x14111da68`): u64 = 0x141126548 (5386691912)
+- `main.pOleInit` (.data, 8 B @ `0x14111dc48`): u64 = 0x141126e08 (5386694152)
+- `main.pOpenClip` (.data, 8 B @ `0x14111d9d8`): u64 = 0x141126250 (5386691152)
+- `main.pOpenName` (.data, 8 B @ `0x14111da58`): u64 = 0x1411264f8 (5386691832)
+- `main.pPathFromID` (.data, 8 B @ `0x14111dac0`): u64 = 0x141126700 (5386692352)
+- `main.pPeek` (.data, 8 B @ `0x14111d920`): u64 = 0x141125eb8 (5386690232)
+- `main.pPeekA` (.data, 8 B @ `0x14111d890`): u64 = 0x141125d50 (5386689872)
+- `main.pPeekM` (.data, 8 B @ `0x14111db90`): u64 = 0x141126ac0 (5386693312)
+- `main.pPostMsg` (.data, 8 B @ `0x14111da08`): u64 = 0x141126340 (5386691392)
+- `main.pPostThr` (.data, 8 B @ `0x14111db88`): u64 = 0x141126a98 (5386693272)
+- `main.pPostThread` (.data, 8 B @ `0x14111dc10`): u64 = 0x141126cf0 (5386693872)
+- `main.pProcAddr` (.data, 8 B @ `0x14111dbe0`): u64 = 0x141126c00 (5386693632)
+- `main.pPropClear` (.data, 8 B @ `0x14111dcc8`): u64 = 0x141126e80 (5386694272)
+- `main.pRegisterClass` (.data, 8 B @ `0x14111d908`): u64 = 0x141125e40 (5386690112)
+- `main.pReleaseCapture` (.data, 8 B @ `0x14111d968`): u64 = 0x141126020 (5386690592)
+- `main.pReleaseDC` (.data, 8 B @ `0x14111d940`): u64 = 0x141125f58 (5386690392)
+- `main.pSaveName` (.data, 8 B @ `0x14111da60`): u64 = 0x141126520 (5386691872)
+- `main.pScreenToClient` (.data, 8 B @ `0x14111d9d0`): u64 = 0x141126228 (5386691112)
+- `main.pSelObj` (.data, 8 B @ `0x14111db10`): u64 = 0x141126890 (5386692752)
+- `main.pSetBits` (.data, 8 B @ `0x14111da18`): u64 = 0x141126390 (5386691472)
+- `main.pSetCapture` (.data, 8 B @ `0x14111d960`): u64 = 0x141125ff8 (5386690552)
+- `main.pSetClip` (.data, 8 B @ `0x14111d9f8`): u64 = 0x1411262f0 (5386691312)
+- `main.pSetCursor` (.data, 8 B @ `0x14111d980`): u64 = 0x141126098 (5386690712)
+- `main.pSetPos` (.data, 8 B @ `0x14111d9c8`): u64 = 0x141126200 (5386691072)
+- `main.pSetStd` (.data, 8 B @ `0x14111dc08`): u64 = 0x141126cc8 (5386693832)
+- `main.pSetText` (.data, 8 B @ `0x14111d990`): u64 = 0x1411260e8 (5386690792)
+- `main.pShellOpen` (.data, 8 B @ `0x14111daa8`): u64 = 0x141126688 (5386692232)
+- `main.pShowWindow` (.data, 8 B @ `0x14111d998`): u64 = 0x141126110 (5386690832)
+- `main.pThisThread` (.data, 8 B @ `0x14111dbf8`): u64 = 0x141126c78 (5386693752)
+- `main.pThreadID` (.data, 8 B @ `0x14111db70`): u64 = 0x141126a48 (5386693192)
+- `main.pThreadPri` (.data, 8 B @ `0x14111db38`): u64 = 0x141126958 (5386692952)
+- `main.pTimeBegin` (.data, 8 B @ `0x14111dad8`): u64 = 0x141126778 (5386692472)
+- `main.pToFront` (.data, 8 B @ `0x14111dc20`): u64 = 0x141126d40 (5386693952)
+- `main.pTransA` (.data, 8 B @ `0x14111d898`): u64 = 0x141125d78 (5386689912)
+- `main.pTranslate` (.data, 8 B @ `0x14111d928`): u64 = 0x141125ee0 (5386690272)
+- `main.pVAlloc` (.data, 8 B @ `0x14111dbe8`): u64 = 0x141126c28 (5386693672)
+- `main.pVProtect` (.data, 8 B @ `0x14111dbf0`): u64 = 0x141126c50 (5386693712)
+- `main.pWait` (.data, 8 B @ `0x14111da00`): u64 = 0x141126318 (5386691352)
+- `main.pWaitBell` (.data, 8 B @ `0x14111dbc8`): u64 = 0x141126b88 (5386693512)
+- `main.pWaitOne` (.data, 8 B @ `0x14111dcd8`): u64 = 0x141126ed0 (5386694352)
+- `main.pWinAt` (.data, 8 B @ `0x14111da80`): u64 = 0x1411265c0 (5386692032)
+- `main.pWndPid` (.data, 8 B @ `0x14111dc28`): u64 = 0x141126d68 (5386693992)
+- `main.padCols` (.data, 32 B @ `0x141121850`): raw (32 B): 78ac18410100000008000000000000000800000000000000
+- `main.padKeys` (.data, 32 B @ `0x1411215f0`): []float64 (len=16) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.painted` (.data, 32 B @ `0x14113ded0`): (BSS / zero-initialized)
+- `main.painters` (.data, 8 B @ `0x14118a5a8`): (BSS / zero-initialized)
+- `main.parkN` (.data, 4 B @ `0x14118a4f0`): (BSS / zero-initialized)
+- `main.parked` (.data, 8192 B @ `0x1411444c0`): (BSS / zero-initialized)
+- `main.pcDim` (.data, 4 B @ `0x14118a444`): (BSS / zero-initialized)
+- `main.pcInk` (.data, 4 B @ `0x14118a44c`): (BSS / zero-initialized)
+- `main.pcLcd` (.data, 4 B @ `0x14118a450`): (BSS / zero-initialized)
+- `main.pcMid` (.data, 4 B @ `0x14118a448`): (BSS / zero-initialized)
+- `main.pcR` (.data, 8 B @ `0x14118a5f0`): (BSS / zero-initialized)
+- `main.pcT` (.data, 8 B @ `0x14118a5e8`): (BSS / zero-initialized)
+- `main.pcW` (.data, 8 B @ `0x14118a5e0`): (BSS / zero-initialized)
+- `main.pedalAt` (.data, 96 B @ `0x1410d1dc0`): raw (96 B): 000000000000000003000000000000000400000000000000
+- `main.pedals` (.data, 32 B @ `0x14113ddd0`): (BSS / zero-initialized)
+- `main.ph72` (.data, 96 B @ `0x1410d2740`): raw (96 B): 0000000000d09140000000000012c6403f355eba490ce23f
+- `main.picID` (.data, 8 B @ `0x14118a5a0`): (BSS / zero-initialized)
+- `main.pickDir` (.data, 8 B @ `0x14111d828`): u64 = 0x1410cb470 (5386318960)
+- `main.pickOpen` (.data, 8 B @ `0x14111d818`): u64 = 0x1410cb3c8 (5386318792)
+- `main.pickSave` (.data, 8 B @ `0x14111d820`): u64 = 0x1410cb400 (5386318848)
+- `main.pkSteps` (.data, 96 B @ `0x1410ceda0`): raw (96 B): 200000000000000000010000000000000008000000000000
+- `main.pkeyName` (.data, 32 B @ `0x1410ce450`): raw (32 B): 000000000000000000000000000000000e00000000000000
+- `main.placeRing` (.data, 32 B @ `0x141121470`): []float64 (len=8) = [3.32, 1.03, 2.44, 0.46, 3.64, 1.9, 2.85, 2.76]
+- `main.platName` (.data, 8 B @ `0x14111dc98`): u64 = 0x1410cb1e8 (5386318312)
+- `main.plugAll` (.data, 32 B @ `0x14113e760`): (BSS / zero-initialized)
+- `main.plugDirs` (.data, 8 B @ `0x14113d038`): (BSS / zero-initialized)
+- `main.plugGrace` (.data, 8 B @ `0x1410cd720`): u64 = 0x12a05f200 (5000000000)
+- `main.plugIn` (.data, 8 B @ `0x14111dc58`): u64 = 0x1410cb160 (5386318176)
+- `main.plugInsts` (.data, 32 B @ `0x14113df50`): (BSS / zero-initialized)
+- `main.plugLook` (.data, 8 B @ `0x14113d030`): (BSS / zero-initialized)
+- `main.plugMem` (.data, 16 B @ `0x14113d860`): (BSS / zero-initialized)
+- `main.plugMore` (.data, 8 B @ `0x14113d018`): (BSS / zero-initialized)
+- `main.plugNo` (.data, 4 B @ `0x14118a458`): (BSS / zero-initialized)
+- `main.plugShown` (.data, 8 B @ `0x14113d020`): (BSS / zero-initialized)
+- `main.plugStart` (.data, 8 B @ `0x14113d028`): (BSS / zero-initialized)
+- `main.plugUse` (.data, 16 B @ `0x14113d870`): (BSS / zero-initialized)
+- `main.polish` (.data, 8 B @ `0x14118a580`): (BSS / zero-initialized)
+- `main.ppAtt` (.data, 32 B @ `0x1410ce4c0`): raw (32 B): 000000000080464000000000000036400000000000002840
+- `main.ppLoud` (.data, 32 B @ `0x1410ce500`): raw (32 B): 0000000000003ec00000000000003bc000000000000041c0
+- `main.ppMake` (.data, 32 B @ `0x1410ce540`): raw (32 B): 00000000000028400000000000002d400000000000002c40
+- `main.ppRel` (.data, 32 B @ `0x1410ce4e0`): raw (32 B): 00000000004070400000000000006e400000000000406040
+- `main.ppSoft` (.data, 32 B @ `0x1410ce520`): raw (32 B): 00000000000043c000000000000042c000000000008044c0
+- `main.pr2a` (.data, 32 B @ `0x141120e90`): []float64 (len=14) = [0.0, 34.0, 36.72, 40.0, 41.04, 42.36, 44.0, 46.0, 48.68, 52.0, 56.16, 61.4, 76.32, 100.0]
+- `main.presetCats` (.data, 32 B @ `0x141121630`): []string (len=9) = ['Mine', 'Vocals: clean', 'Vocals: tuned', 'Vocals: character', 'Vocals: backing', 'Guitar', 'Bass', 'Beats & mix', 'Fix it']
+- `main.probe` (.data, 544 B @ `0x14112a220`): raw (544 B): 00c2eb0b0000000000000000000000000000000000000000
+- `main.probeClick` (.data, 32 B @ `0x14113de50`): (BSS / zero-initialized)
+- `main.quit` (.data, 8 B @ `0x14111d860`): u64 = 0x1410cb0d0 (5386318032)
+- `main.ra76` (.data, 32 B @ `0x141120e70`): []float64 (len=4) = [0.0, 0.0, 0.0, 0.0]
+- `main.raB` (.data, 32 B @ `0x141120fb0`): []float64 (len=7) = [0.316, 2.1, 0.295, 0.465, 0.9, 0.607, 0.629]
+- `main.raG` (.data, 32 B @ `0x1411210b0`): []float64 (len=3) = [0.0, -6.7, 9.0]
+- `main.rawFxs` (.data, 8 B @ `0x14113cef8`): (zero-initialized)
+- `main.rawFxs0` (.data, 8 B @ `0x14113cf00`): (zero-initialized)
+- `main.rawLook` (.data, 8 B @ `0x14113cf08`): (zero-initialized)
+- `main.reveal` (.data, 8 B @ `0x14111d830`): u64 = 0x1410cb4f0 (5386319088)
+- `main.rl76` (.data, 32 B @ `0x141120e50`): []float64 (len=4) = [0.0, 0.0, 0.0, 0.0]
+- `main.rlB` (.data, 32 B @ `0x141120ff0`): []float64 (len=6) = [7.72, 0.0146, 0.758, 0.0222, 0.92, 10.75]
+- `main.rlG` (.data, 32 B @ `0x141121090`): []float64 (len=4) = [82.7, 127.0, 261.0, 563.0]
+- `main.rockHigh` (.data, 96 B @ `0x1410d2680`): raw (96 B): 0000000000a07640000000000019c4400f0bb5a679c7e13f
+- `main.rockLow` (.data, 96 B @ `0x1410d26e0`): raw (96 B): 0000000000c07240000000000019c4400f0bb5a679c7e13f
+- `main.rollBeats` (.data, 32 B @ `0x1411217f0`): []float64 (len=8) = [1.0, 0.5, 0.25, 0.125, 0.666667, 0.333333, 0.166667, 0.0]
+- `main.rollGrid` (.data, 32 B @ `0x1411217d0`): []string (len=8) = ['1/4', '1/8', '1/16', '1/32', '1/4T', '1/8T', '1/16T', 'Off']
+- `main.rollLooks` (.data, 32 B @ `0x141121810`): []string (len=3) = ['Normal', 'Smart keys', 'FL style']
+- `main.roomMaps` (.data, 32 B @ `0x141121830`): raw (32 B): a8b013410100000011000000000000001100000000000000
+- `main.roomMem` (.data, 64 B @ `0x14113eb80`): (BSS / zero-initialized)
+- `main.roomNames` (.data, 32 B @ `0x141120d10`): []string (len=8) = ['Vocal booth', 'Bedroom', 'Wood room', 'Small club', 'Theatre', 'Concert hall', 'Stone church', 'Bright plate']
+- `main.rooms` (.data, 32 B @ `0x141120d30`): []float64 (len=8) = [1.6, 2.1, 2.3, 0.16, 0.14, 0.09, 1.0, 0.2]
+- `main.rulH` (.data, 24 B @ `0x1410cd740`): raw (24 B): 0000000000003e4006060402020302050100010302010101
+- `main.running` (.data, 1 B @ `0x1410cd561`): raw (1 B): 01
+- `main.scaleMask` (.data, 32 B @ `0x1411213f0`): []float64 (len=9) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.scaleNames` (.data, 32 B @ `0x1411213d0`): []string (len=10) = ['Major', 'Minor', 'Chromatic', 'Major pent.', 'Minor pent.', 'Blues', 'Dorian', 'Mixolydian', 'Harm. minor', 'Custom']
+- `main.scratchRoutine` (.data, 32 B @ `0x141121890`): []float64 (len=8) = [0.0, 1.0, 0.0, 2.0, 0.0, 2.0, 0.0, 1.0]
+- `main.scratchSpeeds` (.data, 32 B @ `0x1411218b0`): []float64 (len=4) = [0.0, 0.0, 0.5, 0.0]
+- `main.scratches` (.data, 32 B @ `0x141121870`): []float64 (len=8) = [0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+- `main.setTitle` (.data, 8 B @ `0x14111d838`): u64 = 0x1410cb570 (5386319216)
+- `main.shaveDown` (.data, 8 B @ `0x14113cff0`): (zero-initialized)
+- `main.shell32` (.data, 8 B @ `0x14111d8e8`): u64 = 0x1411257c8 (5386688456)
+- `main.shorter` (.data, 8 B @ `0x14113d0d8`): (BSS / zero-initialized)
+- `main.sightJobs` (.data, 64 B @ `0x14113e8e0`): (BSS / zero-initialized)
+- `main.sightKind` (.data, 8 B @ `0x14113d040`): (BSS / zero-initialized)
+- `main.sightMem` (.data, 64 B @ `0x14113e8a0`): (BSS / zero-initialized)
+- `main.sincHalf` (.data, 8 B @ `0x1410cd700`): u64 = 0x40 (64)
+- `main.singParts` (.data, 32 B @ `0x141121230`): []string (len=12) = ['Octave down', 'Sixth down', 'Fifth down', 'Fourth down', 'Third down', 'Double', 'Second up', 'Third up', 'Fourth up', 'Fifth up', 'Sixth up', 'Octave up']
+- `main.singSteps` (.data, 32 B @ `0x141121250`): raw (32 B): 402a0d41010000000c000000000000000c00000000000000
+- `main.siteURL` (.data, 16 B @ `0x14111ebd0`): string = ''
+- `main.sl2a` (.data, 32 B @ `0x141120ed0`): []float64 (len=14) = [0.45, 0.45, 0.42, 0.45, 0.52, 0.62, 0.776, 0.805, 0.843, 0.85, 0.861, 0.863, 0.854, 0.85]
+- `main.slG` (.data, 32 B @ `0x1411210d0`): []float64 (len=2) = [0.0, 0.0]
+- `main.slab` (.data, 64 B @ `0x14113f240`): (BSS / zero-initialized)
+- `main.slabFailed` (.data, 8 B @ `0x1410cd710`): u64 = 0x4 (4)
+- `main.smG` (.data, 32 B @ `0x141121070`): []float64 (len=6) = [0.028, 0.177, 0.128, 0.098, 0.091, 0.057]
+- `main.smoothKinds` (.data, 32 B @ `0x141121bb0`): []float64 (len=3) = [0.0, 0.0, 85.0]
+- `main.snapBeats` (.data, 32 B @ `0x141120bf0`): []float64 (len=8) = [0.0, 0.0, 2.0, 1.0, 0.5, 0.25, 0.666667, 0.333333]
+- `main.snapNames` (.data, 32 B @ `0x141120bd0`): []string (len=8) = ['Auto', 'Bar', '1/2', '1/4', '1/8', '1/16', '1/4T', '1/8T']
+- `main.soloAmp` (.data, 0 B @ `0x14113cea0`): (zero-initialized)
+- `main.soloCabs` (.data, 8 B @ `0x14113cf20`): (zero-initialized)
+- `main.soundAka` (.data, 8 B @ `0x14113d008`): (BSS / zero-initialized)
+- `main.soundBy` (.data, 8 B @ `0x14113d068`): (BSS / zero-initialized)
+- `main.soundCats` (.data, 32 B @ `0x14113dfd0`): (BSS / zero-initialized)
+- `main.sounds` (.data, 32 B @ `0x14113dfb0`): (BSS / zero-initialized)
+- `main.spaceTypes` (.data, 32 B @ `0x141120c70`): []string (len=9) = ['Basic', 'Room', 'Chamber', 'Small Ambience', 'Medium Ambience', 'Large Hall', 'Small Hall', 'Church', 'Long Plate']
+- `main.springs` (.data, 736 B @ `0x1410d3d60`): raw (736 B): 7b14ae47e17a1040000000000064b9400000000000d88740
+- `main.sprites` (.data, 8 B @ `0x14113cfe8`): (zero-initialized)
+- `main.stBySize` (.data, 160 B @ `0x14112fe60`): []float64 (len=7) = [0.185, 0.778, 1.608, 4.671, 9.159, 15.44, 48.1]
+- `main.stByTone` (.data, 1024 B @ `0x14112ff00`): []float64 (len=6) = [3.55, 4.246, 4.37, 4.671, 4.362, 4.581]
+- `main.stSize` (.data, 32 B @ `0x141121ad0`): []float64 (len=7) = [0.0, 5.0, 10.0, 25.0, 40.0, 60.0, 100.0]
+- `main.stTone` (.data, 32 B @ `0x141121af0`): []float64 (len=6) = [0.0, 20.0, 40.0, 60.0, 80.0, 100.0]
+- `main.stackAt` (.data, 640 B @ `0x1410cfb60`): raw (640 B): 00000000000028400000000000001c400000000000001440
+- `main.stackRatio` (.data, 64 B @ `0x14118aea0`): (BSS / zero-initialized)
+- `main.starters` (.data, 32 B @ `0x141121270`): []float64 (len=15) = [0.0, 0.0, 0.0, 0.0, 120.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.starts` (.data, 8 B @ `0x14113d070`): (BSS / zero-initialized)
+- `main.stock` (.data, 32 B @ `0x14113df70`): (BSS / zero-initialized)
+- `main.stomps` (.data, 32 B @ `0x141121450`): []float64 (len=7) = [480.0, 750.0, 6.0, 6.0, 36.0, 0.0, 0.5]
+- `main.strumKnob` (.data, 1824 B @ `0x14112ed60`): raw (1824 B): 36a780400100000005000000000000000000000000000000
+- `main.strumWays` (.data, 32 B @ `0x141121910`): []string (len=3) = ['Low to high', 'High to low', 'Back and forth']
+- `main.stutMany` (.data, 32 B @ `0x141121930`): []float64 (len=4) = [0.0, 0.0, 0.0, 0.0]
+- `main.stutSteps` (.data, 32 B @ `0x141121950`): []float64 (len=5) = [0.0, 0.0, 0.5, 0.0, 0.0]
+- `main.subFloat` (.data, 16 B @ `0x14118aa60`): (BSS / zero-initialized)
+- `main.synCards` (.data, 32 B @ `0x1411219b0`): []string (len=7) = ['Wave 1', 'Wave 2', 'Wave 3', 'Filter', 'Shape', 'Wobble', 'Extras']
+- `main.synPs` (.data, 32 B @ `0x14113e010`): (BSS / zero-initialized)
+- `main.synStarts` (.data, 32 B @ `0x1411219d0`): []float64 (len=15) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.synTips` (.data, 8 B @ `0x14113d088`): (BSS / zero-initialized)
+- `main.synWaves` (.data, 32 B @ `0x141121970`): []string (len=7) = ['Sine', 'Triangle', 'Saw', 'Square', 'Pulse', 'Organ', 'Drawn']
+- `main.t0ms` (.data, 8 B @ `0x14118a5d8`): (BSS / zero-initialized)
+- `main.takeRoom` (.data, 8 B @ `0x1410cd6f8`): u64 = 0xf0 (240)
+- `main.tape37` (.data, 32 B @ `0x1411211d0`): []float64 (len=6) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.tape37d` (.data, 32 B @ `0x1411211f0`): []float64 (len=6) = [1.64, 6.14, -0.15, -0.8, 0.47, -2.69]
+- `main.tape37g` (.data, 32 B @ `0x141121210`): string = '333333'
+- `main.tapeTab` (.data, 4128 B @ `0x14118ee60`): (BSS / zero-initialized)
+- `main.th2a` (.data, 32 B @ `0x141120eb0`): []float64 (len=14) = [70.0, 20.0, 7.0, -2.7, -5.0, -7.4, -9.6, -13.5, -18.4, -22.1, -24.4, -27.7, -36.9, -44.7]
+- `main.thB` (.data, 32 B @ `0x141120f90`): []float64 (len=6) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.thBx` (.data, 32 B @ `0x141120f70`): []float64 (len=9) = [-20.0, -11.68, -8.3, -4.26, -0.48, 2.22, 5.13, 8.37, 10.0]
+- `main.thG` (.data, 32 B @ `0x141121030`): []float64 (len=11) = [-44.4, -42.5, -38.9, -34.7, -30.1, -25.4, -21.0, -16.9, -13.0, -9.94, -7.97]
+- `main.thGx` (.data, 32 B @ `0x141121010`): []float64 (len=11) = [-15.0, -12.0, -9.0, -6.0, -3.0, 0.0, 3.0, 6.0, 9.0, 12.0, 15.0]
+- `main.thMem` (.data, 8 B @ `0x14113d0a0`): (BSS / zero-initialized)
+- `main.themes` (.data, 32 B @ `0x1411219f0`): []float64 (len=8) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.thisExe` (.data, 8 B @ `0x14111dcb0`): u64 = 0x1410cb208 (5386318344)
+- `main.ticked` (.data, 4 B @ `0x14118a454`): (BSS / zero-initialized)
+- `main.tideKnobs` (.data, 32 B @ `0x141121a30`): []string (len=5) = ['Transition', 'Tolerance', 'Hold', 'Vibrato', 'Amount']
+- `main.tideStyles` (.data, 32 B @ `0x141121a50`): []float64 (len=7) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.tideVoices` (.data, 32 B @ `0x141121a10`): []float64 (len=4) = [65.0, 1050.0, 55.0, 420.0]
+- `main.topH` (.data, 8 B @ `0x1410cd738`): u64 = 0x4056000000000000 (4635892866424504320)
+- `main.tpRows` (.data, 8 B @ `0x14113cf48`): (zero-initialized)
+- `main.trackCols` (.data, 32 B @ `0x141121b50`): raw (32 B): a0ad1841010000000a000000000000000a00000000000000
+- `main.tray` (.data, 32 B @ `0x14113df10`): (BSS / zero-initialized)
+- `main.tuneStyles` (.data, 32 B @ `0x141121a70`): []float64 (len=7) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.twoKinds` (.data, 32 B @ `0x141121a90`): []string (len=2) = ['Older', 'Measured']
+- `main.typeKeys` (.data, 32 B @ `0x1411215d0`): []float64 (len=18) = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+- `main.typeStep` (.data, 2080 B @ `0x1410d02c0`): raw (2080 B): 000000000000000002000000000000000400000000000000
+- `main.univerbTypes` (.data, 32 B @ `0x141120c50`): []string (len=8) = ['Atrium', 'Classroom', 'Campus Steps', 'Rhythm Chamber', 'Innovation Hall', 'Dorm Hall', 'Union Stairwell', "Women's Institute"]
+- `main.unpackOther` (.data, 8 B @ `0x14113d0d0`): (BSS / zero-initialized)
+- `main.updDrop` (.data, 8 B @ `0x14111dca8`): u64 = 0x1410cb200 (5386318336)
+- `main.updFrom` (.data, 8 B @ `0x14111dca0`): u64 = 0x1410cb1f8 (5386318328)
+- `main.updPut` (.data, 8 B @ `0x14113d0b0`): (BSS / zero-initialized)
+- `main.updStart` (.data, 8 B @ `0x14113d0b8`): (BSS / zero-initialized)
+- `main.user32` (.data, 8 B @ `0x14111d8c8`): u64 = 0x141125748 (5386688328)
+- `main.user32a` (.data, 8 B @ `0x14111d888`): u64 = 0x141125728 (5386688296)
+- `main.userKits` (.data, 32 B @ `0x14113e030`): (BSS / zero-initialized)
+- `main.userPresets` (.data, 32 B @ `0x14113dff0`): (BSS / zero-initialized)
+- `main.usr` (.data, 8 B @ `0x14111db78`): u64 = 0x141125868 (5386688616)
+- `main.vcSinc` (.data, 32832 B @ `0x14119bda0`): (BSS / zero-initialized)
+- `main.vdb` (.data, 1024 B @ `0x14118c720`): (BSS / zero-initialized)
+- `main.vid` (.data, 32 B @ `0x14118abc0`): (BSS / zero-initialized)
+- `main.vidLooks` (.data, 32 B @ `0x141121b90`): []string (len=3) = ['Bars', 'Wave', 'Ring']
+- `main.vidShapes` (.data, 32 B @ `0x141121b70`): []string (len=3) = ['Tall', 'Square', 'Wide']
+- `main.visitTop` (.data, 8 B @ `0x1410cd718`): u64 = 0x404a000000000000 (4632515166703976448)
+- `main.voiceMem` (.data, 8 B @ `0x14113d048`): (BSS / zero-initialized)
+- `main.voxDials` (.data, 32 B @ `0x141121bd0`): []float64 (len=6) = [0.0, 0.0, 0.0, 0.0, -24.0, 24.0]
+- `main.wasNamed` (.data, 32 B @ `0x1411218d0`): []string (len=2) = ['howie-Lab', 'BetterLab']
+- `main.watchOnce` (.data, 16 B @ `0x14118a870`): (BSS / zero-initialized)
+- `main.webAgain` (.data, 8 B @ `0x14113d0c0`): (BSS / zero-initialized)
+- `main.whole` (.data, 1 B @ `0x1410cd562`): raw (1 B): 01
+- `main.wholeAt` (.data, 32 B @ `0x14113def0`): (BSS / zero-initialized)
+- `main.winmm` (.data, 8 B @ `0x14111d8f8`): u64 = 0x141125808 (5386688520)
+- `main.wvExp` (.data, 1024 B @ `0x14118cb20`): (BSS / zero-initialized)
+- `howiestudio/vst..inittask` (.data, 16 B @ `0x1410cde40`): raw (16 B): 000000000100000000be1e4001000000
+- `howiestudio/vst.Back` (.data, 8 B @ `0x14113d2b8`): (BSS / zero-initialized)
+- `howiestudio/vst.Back6` (.data, 8 B @ `0x14113d2c8`): (BSS / zero-initialized)
+- `howiestudio/vst.Call` (.data, 8 B @ `0x14113d2b0`): (BSS / zero-initialized)
+- `howiestudio/vst.OldFolder` (.data, 16 B @ `0x14113da10`): (BSS / zero-initialized)
+- `howiestudio/vst.Say` (.data, 8 B @ `0x14111e080`): u64 = 0x1410cbef8 (5386321656)
+- `howiestudio/vst.held` (.data, 64 B @ `0x14113edc0`): (BSS / zero-initialized)
+- `howiestudio/vst.iAttrs` (.data, 16 B @ `0x1410cdf40`): raw (16 B): eb0000000000330000000011000000e4
+- `howiestudio/vst.iChanges` (.data, 16 B @ `0x1410cdf10`): raw (16 B): 6300000000005600000000a80000009d
+- `howiestudio/vst.iComponent` (.data, 16 B @ `0x1410cde80`): raw (16 B): 3100000000000100000000ee00000002
+- `howiestudio/vst.iConnect` (.data, 16 B @ `0x1410cdeb0`): raw (16 B): 6f00000000002600000000bf000000d1
+- `howiestudio/vst.iController` (.data, 16 B @ `0x1410cdea0`): raw (16 B): e300000000008d00000000cc0000009e
+- `howiestudio/vst.iEvents` (.data, 16 B @ `0x1410cdf00`): raw (16 B): 140000000000fe000000009700000044
+- `howiestudio/vst.iFactory2` (.data, 16 B @ `0x1410cde60`): raw (16 B): 5000000000000b00000000b9000000bb
+- `howiestudio/vst.iFactory3` (.data, 16 B @ `0x1410cde70`): raw (16 B): ab000000000057000000001000000031
+- `howiestudio/vst.iFrame` (.data, 16 B @ `0x1410cdee0`): raw (16 B): 0100000000009300000000a0000000a3
+- `howiestudio/vst.iHandler` (.data, 16 B @ `0x1410cded0`): raw (16 B): a30000000000db000000000c000000c6
+- `howiestudio/vst.iHostApp` (.data, 16 B @ `0x1410cdec0`): raw (16 B): cc000000000069000000008c000000e5
+- `howiestudio/vst.iMessage` (.data, 16 B @ `0x1410cdf30`): raw (16 B): 3b0000000000db00000000f800000013
+- `howiestudio/vst.iProcessor` (.data, 16 B @ `0x1410cde90`): raw (16 B): 9900000000003c000000009d0000003d
+- `howiestudio/vst.iQueue` (.data, 16 B @ `0x1410cdf20`): raw (16 B): 1800000000006f0000000056000000ba
+- `howiestudio/vst.iScale` (.data, 32 B @ `0x1410cdf50`): raw (32 B): 90000000000025000000007a0000003f0000000000000000
+- `howiestudio/vst.iStream` (.data, 16 B @ `0x1410cdef0`): raw (16 B): a200000000005200000000900000009b
+- `howiestudio/vst.iUnknown` (.data, 16 B @ `0x1410cde50`): raw (16 B): 00000000000000000000000000000046
+- `howiestudio/vst.lent` (.data, 8192 B @ `0x1411464c0`): (BSS / zero-initialized)
+- `howiestudio/vst.oldBack` (.data, 8 B @ `0x14118a808`): (BSS / zero-initialized)
+- `howiestudio/vst.oldOne` (.data, 8 B @ `0x14113d2d0`): (BSS / zero-initialized)
+- `howiestudio/vst.once` (.data, 16 B @ `0x14118a8b0`): (BSS / zero-initialized)
+- `howiestudio/vst.ours` (.data, 8 B @ `0x14113d2c0`): (BSS / zero-initialized)
+- `howiestudio/vst.turn` (.data, 4 B @ `0x14118a554`): (BSS / zero-initialized)

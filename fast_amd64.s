@@ -1,0 +1,207 @@
+//go:build amd64
+
+// Recovered 1-to-1 from Howie Studio (howiestudio/fast_amd64.s)
+#include "textflag.h"
+
+// func fillPix(p *uint32, n int, c uint32)
+TEXT ·fillPix(SB), NOSPLIT, $0-20
+	MOVQ	p+0(FP), DI
+	MOVQ	n+8(FP), CX
+	MOVL	c+16(FP), AX
+	MOVQ	AX, X0
+	PSHUFD	$0, X0, X0
+
+loop16:
+	CMPQ	CX, $16
+	JL	loop4
+	MOVOU	X0, 0(DI)
+	MOVOU	X0, 16(DI)
+	MOVOU	X0, 32(DI)
+	MOVOU	X0, 48(DI)
+	ADDQ	$64, DI
+	SUBQ	$16, CX
+	JMP	loop16
+
+loop4:
+	CMPQ	CX, $4
+	JL	tail
+	MOVOU	X0, 0(DI)
+	ADDQ	$16, DI
+	SUBQ	$4, CX
+	JMP	loop4
+
+tail:
+	TESTQ	CX, CX
+	JLE	done
+	MOVL	AX, 0(DI)
+	ADDQ	$4, DI
+	DECQ	CX
+	JMP	tail
+
+done:
+	RET
+
+// func mixPix(p *uint32, n int, c uint32, a uint32)
+TEXT ·mixPix(SB), NOSPLIT, $0-24
+	MOVQ	p+0(FP), DI
+	MOVQ	n+8(FP), CX
+	MOVL	c+16(FP), AX
+	MOVL	a+20(FP), BX
+	PXOR	X7, X7
+	MOVQ	AX, X0
+	PUNPCKLBW X7, X0
+	PUNPCKLQDQ X0, X0
+	MOVQ	BX, X1
+	PSHUFLW	$0, X1, X1
+	PUNPCKLQDQ X1, X1
+	PMULLW	X1, X0
+	MOVL	$0x00800080, DX
+	MOVQ	DX, X2
+	PSHUFD	$0, X2, X2
+	PADDW	X2, X0
+	MOVL	$0xff, DX
+	SUBL	BX, DX
+	MOVQ	DX, X3
+	PSHUFLW	$0, X3, X3
+	PUNPCKLQDQ X3, X3
+	MOVL	$0xff000000, DX
+	MOVQ	DX, X4
+	PSHUFD	$0, X4, X4
+
+mix4:
+	CMPQ	CX, $4
+	JL	mix1
+	MOVOU	0(DI), X5
+	MOVO	X5, X6
+	PUNPCKLBW X7, X5
+	PUNPCKHBW X7, X6
+	PMULLW	X3, X5
+	PMULLW	X3, X6
+	PADDW	X0, X5
+	PADDW	X0, X6
+	PSRLW	$8, X5
+	PSRLW	$8, X6
+	PACKUSWB X6, X5
+	POR	X4, X5
+	MOVOU	X5, 0(DI)
+	ADDQ	$16, DI
+	SUBQ	$4, CX
+	JMP	mix4
+
+mix1:
+	TESTQ	CX, CX
+	JLE	mixdone
+	MOVL	0(DI), X5
+	PUNPCKLBW X7, X5
+	PMULLW	X3, X5
+	PADDW	X0, X5
+	PSRLW	$8, X5
+	PACKUSWB X5, X5
+	POR	X4, X5
+	MOVL	X5, 0(DI)
+	ADDQ	$4, DI
+	DECQ	CX
+	JMP	mix1
+
+mixdone:
+	RET
+
+// func cpuFMA() bool
+TEXT ·cpuFMA(SB), NOSPLIT, $0-1
+	MOVB	$0, ret+0(FP)
+	MOVL	$0, AX
+	CPUID
+	CMPL	AX, $7
+	JL	nofma
+	MOVL	$1, AX
+	XORL	CX, CX
+	CPUID
+	MOVL	CX, DX
+	ANDL	$0x18001000, DX
+	CMPL	DX, $0x18001000
+	JNE	nofma
+	XORL	CX, CX
+	XGETBV
+	ANDL	$6, AX
+	CMPL	AX, $6
+	JNE	nofma
+	MOVL	$7, AX
+	XORL	CX, CX
+	CPUID
+	ANDL	$0x20, BX
+	JE	nofma
+	MOVB	$1, ret+0(FP)
+nofma:
+	RET
+
+// func cmacF(dstRe, dstIm, aRe, aIm, bRe, bIm *float32, n int)
+TEXT ·cmacF(SB), NOSPLIT, $0-56
+	MOVQ	dstRe+0(FP), DI
+	MOVQ	dstIm+8(FP), SI
+	MOVQ	aRe+16(FP), R8
+	MOVQ	aIm+24(FP), R9
+	MOVQ	bRe+32(FP), R10
+	MOVQ	bIm+40(FP), R11
+	MOVQ	n+48(FP), CX
+	XORQ	AX, AX
+
+cmacloop:
+	CMPQ	AX, CX
+	JGE	cmacdone
+	VMOVUPS	0(R8)(AX*4), Y0
+	VMOVUPS	0(R9)(AX*4), Y1
+	VMOVUPS	0(R10)(AX*4), Y2
+	VMOVUPS	0(R11)(AX*4), Y3
+	VMOVUPS	0(DI)(AX*4), Y4
+	VMOVUPS	0(SI)(AX*4), Y5
+	VFMADD231PS Y2, Y0, Y4
+	VFNMADD231PS Y3, Y1, Y4
+	VFMADD231PS Y3, Y0, Y5
+	VFMADD231PS Y2, Y1, Y5
+	VMOVUPS	Y4, 0(DI)(AX*4)
+	VMOVUPS	Y5, 0(SI)(AX*4)
+	ADDQ	$8, AX
+	JMP	cmacloop
+
+cmacdone:
+	VZEROUPPER
+	RET
+
+// func dotF(a, b *float32, n int) float32
+TEXT ·dotF(SB), NOSPLIT, $0-28
+	MOVQ	a+0(FP), SI
+	MOVQ	b+8(FP), DI
+	MOVQ	n+16(FP), CX
+	XORQ	AX, AX
+	VXORPS	Y0, Y0, Y0
+	VXORPS	Y1, Y1, Y1
+
+dotloop:
+	CMPQ	AX, CX
+	JGE	dotdone
+	VMOVUPS	0(SI)(AX*4), Y2
+	VMOVUPS	32(SI)(AX*4), Y3
+	VFMADD231PS 0(DI)(AX*4), Y2, Y0
+	VFMADD231PS 32(DI)(AX*4), Y3, Y1
+	ADDQ	$16, AX
+	JMP	dotloop
+
+dotdone:
+	VADDPS	Y1, Y0, Y0
+	VEXTRACTF128 $1, Y0, X1
+	VADDPS	X1, X0, X0
+	VHADDPS	X0, X0, X0
+	VHADDPS	X0, X0, X0
+	VMOVSS	X0, ret+24(FP)
+	VZEROUPPER
+	RET
+
+// func setCSR(v uint32) uint32
+TEXT ·setCSR(SB), NOSPLIT, $8-12
+	STMXCSR	0(SP)
+	MOVL	0(SP), AX
+	MOVL	AX, ret+8(FP)
+	MOVL	v+0(FP), AX
+	MOVL	AX, 0(SP)
+	LDMXCSR	0(SP)
+	RET

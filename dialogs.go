@@ -1,0 +1,73 @@
+// Recovered from Howie Studio (howiestudio/dialogs.go)
+// Platforms: darwin, linux, windows
+package main
+
+// ============================================================================
+// Recovered Function Map (66 symbols in dialogs.go)
+// ============================================================================
+// L0029-L0050 ( 1408 B)  main.(*UI).list
+// L0053-L0184 ( 1856 B)  main.(*App).presetDlg
+//     L0066-L0070 ( 1024 B)  main.(*App).presetDlg.func1
+// L0068-L0068 (  224 B)  main.(*App).presetDlg.func1.1
+//     L0072-L0183 ( 5728 B)  main.(*App).presetDlg.func2
+// L0114-L0187 ( 4928 B)  main.(*App).presetDlg.func2.1
+// L0141-L0149 (  352 B)  main.(*App).presetDlg.func2.1.1
+// L0152-L0156 (   96 B)  main.(*App).presetDlg.func2.1.2
+// L0187-L0197 (  608 B)  main.(*App).confirm.1
+//     L0187-L0197 (  608 B)  main.(*App).confirm.func1
+// L0199-L0228 ( 1408 B)  main.(*App).addShared
+// L0232-L0246 (  928 B)  main.(*App).describeDlg.1
+// L0260-L0272 ( 1472 B)  main.(*App).buildDlg
+// L0273-L0284 (  800 B)  main.(*App).editPlugin
+// L0285-L0439 ( 1568 B)  main.(*App).builderUI
+//     L0305-L0435 ( 7520 B)  main.(*App).builderUI.func1
+// L0325-L0325 (   64 B)  main.(*App).builderUI.func1.1
+// L0349-L0349 (   32 B)  main.(*App).builderUI.func1.2
+// L0352-L0352 (   96 B)  main.(*App).builderUI.func1.3
+// L0366-L0366 (   96 B)  main.(*App).builderUI.func1.4
+// L0377-L0434 ( 4416 B)  main.(*App).builderUI.func1.5
+// L0429-L0429 (   32 B)  main.(*App).builderUI.func1.5.1
+// L0431-L0431 (   32 B)  main.(*App).builderUI.func1.5.2
+// L0441-L0444 (  192 B)  main.(*App).delPlugin.1
+// L0469-L0477 (  288 B)  main.(*App).stemsDlg
+// L0484-L0630 (  704 B)  main.(*App).exportWin
+//     L0491-L0629 ( 7040 B)  main.(*App).exportWin.func1
+// L0525-L0533 (  704 B)  main.(*App).exportWin.func1.1
+// L0561-L0561 (   32 B)  main.(*App).exportWin.func1.3
+// L0579-L0596 ( 1536 B)  main.(*App).exportWin.func1.4
+// L0612-L0621 (  640 B)  main.(*App).exportWin.func1.5
+// L0631-L0803 ( 3104 B)  main.(*App).export
+//     L0664-L0802 ( 4000 B)  main.(*App).export.func1
+// L0666-L0672 (  640 B)  main.(*App).export.func1.1
+// L0674-L0674 (   96 B)  main.(*App).export.func1.2.1
+// L0677-L0677 (   96 B)  main.(*App).export.func1.3
+//     L0698-L0698 (   64 B)  main.(*App).export.func1.deferwrap1
+// L0719-L0760 ( 2048 B)  main.(*App).export.func1.4
+//     L0720-L0720 (   64 B)  main.(*App).export.func1.4.deferwrap1
+// L0732-L0739 (  352 B)  main.(*App).export.func1.4.1
+// L0786-L0801 (  576 B)  main.(*App).export.func1.5
+// L0787-L0800 (  992 B)  main.(*App).export.func1.5.1
+// L0806-L0845 ( 2720 B)  main.(*Project).alone
+// L0847-L0866 ( 1856 B)  main.(*App).exportClip
+//     L0871-L1017 ( 8832 B)  main.(*App).audioDlg.func1
+// L0899-L0899 (  160 B)  main.(*App).audioDlg.func1.1
+// L0899-L0899 (   96 B)  main.(*App).audioDlg.func1.1.1
+// L0909-L0923 ( 1440 B)  main.(*App).audioDlg.func1.2
+// L0916-L0916 (   96 B)  main.(*App).audioDlg.func1.2.1
+// L0919-L0919 (   96 B)  main.(*App).audioDlg.func1.2.2
+// L0935-L0935 (   64 B)  main.(*App).audioDlg.func1.3
+// L0953-L0953 (   64 B)  main.(*App).audioDlg.func1.4
+// L0960-L0960 (   64 B)  main.(*App).audioDlg.func1.5
+// L0973-L0973 (   64 B)  main.(*App).audioDlg.func1.6
+// L1025-L1106 ( 1120 B)  main.(*App).importDlg
+//     L1040-L1046 (  128 B)  main.(*App).importDlg.func1
+//     L1048-L1101 ( 2016 B)  main.(*App).importDlg.func2
+// L1052-L1070 ( 1088 B)  main.(*App).importDlg.func2.1
+// L1071-L1083 ( 1248 B)  main.(*App).importDlg.func2.2
+// L1099-L1108 (  256 B)  main.(*App).importDlg.func2.3
+//     L1101-L1105 (   64 B)  main.(*App).importDlg.func3
+// L1108-L1157 ( 2080 B)  main.(*App).doImport.1
+// L1122-L1122 (   96 B)  main.(*App).doImport.1.1
+// L1142-L1156 (  928 B)  main.(*App).doImport.1.2
+//     L1167-L1214 ( 2464 B)  main.(*App).tuner.func1
+//     L1218-L1235 (  896 B)  main.(*App).shortcuts.func1

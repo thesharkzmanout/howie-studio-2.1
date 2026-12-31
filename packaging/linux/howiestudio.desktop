@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Howie Studio
+Comment=Digital Audio Workstation
+Exec=howiestudio %f
+Icon=howiestudio
+Terminal=false
+Categories=AudioVideo;Audio;Music;
+MimeType=application/x-howiestudio;

@@ -1,0 +1,4 @@
+# Large generated disassembly files (keep locally for lifting; re-generatable from v1.91 binaries)
+recovery/disasm/
+*.exe
+witanestudio

@@ -1,0 +1,25 @@
+Howie Studio
+
+START
+Double-click Howie-Studio.exe. There is nothing to install.
+If Windows says "Windows protected your PC", click More info, then Run anyway.
+
+RECORD
+Pick your mic under Settings > Audio setup, press the round button on a track, then press R.
+
+MAKE BEATS
+Add track > Instrument, Drum machine or Sampler. Play with the letters on your keyboard,
+the mouse, or a MIDI keyboard. Press the round red button at the top to record what you play.
+Want more instruments? Drop any SoundFont (.sf2) or FL Studio .dwp file on the window.
+
+USE YOUR PLUGINS
+VST plugins you have installed show up automatically in the effects list under Plugins
+and with the sounds of an instrument track. No installer? Put the .vst3 file in
+Documents > Howie Studio > Plugins, then Tools > Plugins > Look again.
+
+IF THE SOUND CRACKLES
+Settings > Audio setup, and choose a bigger buffer.
+
+YOUR FILES
+Everything you save is in Documents\Howie Studio.
+If the app crashes, "crash log.txt" in that folder says why.
