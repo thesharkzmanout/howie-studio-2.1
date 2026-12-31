@@ -1,12 +1,21 @@
-Howie Studio for Linux
+Howie Studio 2.1 for Linux (64-bit x86_64)
 
-On Ubuntu, Mint, Debian and Pop!_OS the .deb file is easiest: open it and press Install.
+INSTALL / RUN
+- On Ubuntu, Debian, Linux Mint, and Pop!_OS: install the .deb package:
+    sudo apt install ./Howie-Studio-v2.1.0-Linux-amd64.deb
+  Then launch "Howie Studio" from your apps menu or run `howiestudio`.
+- Portable .tar.gz (works on any 64-bit Linux):
+    chmod +x Howie-Studio && ./Howie-Studio
 
-This folder works on any 64-bit Linux:
-1. Put the folder where you want to keep it.
-2. Right click the Howie-Studio file, open Properties and allow it to run as a program.
-3. Open it. If nothing happens, open a terminal in this folder and type ./Howie-Studio
-   After that it is in your apps menu.
+REQUIREMENTS
+- X11 display (or XWayland on Wayland desktops).
+- PipeWire (pw-cat), PulseAudio (pacat), or ALSA (aplay) for 48 kHz stereo audio.
+- zenity or kdialog for native Open/Save file pickers.
 
-It needs PipeWire, PulseAudio or ALSA for sound, which nearly every desktop already has.
-To pick files it uses zenity or kdialog. If yours has neither, install zenity.
+QUICK CONTROLS
+- SPACE: Play / Pause ("Howie's Reef Beat" demo loads ready to play!)
+- ENTER: Stop & Rewind
+- L: Toggle Loop   |   K: Toggle Metronome Click
+- Z-M / Q-P: Play live synth keys or audition drum pads
+- Ctrl+S / Ctrl+O / Ctrl+E: Save .howie project / Open project / Export 48 kHz stereo WAV
+- F1 (or Home button): Widemouth Howie Welcome & 8-Theme Gallery

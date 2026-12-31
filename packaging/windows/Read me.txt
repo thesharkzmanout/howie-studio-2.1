@@ -1,25 +1,21 @@
-Howie Studio
+Howie Studio 2.1 for Windows (64-bit)
 
 START
 Double-click Howie-Studio.exe. There is nothing to install.
-If Windows says "Windows protected your PC", click More info, then Run anyway.
+If Windows SmartScreen says "Windows protected your PC", click "More info", then "Run anyway".
 
-RECORD
-Pick your mic under Settings > Audio setup, press the round button on a track, then press R.
+QUICK CONTROLS
+- SPACE: Play / Pause ("Howie's Reef Beat" demo loads ready to play!)
+- ENTER: Stop & Rewind
+- L: Toggle Loop   |   K: Toggle Metronome Click
+- Z-M / Q-P: Play live synth keys or audition drum pads
+- Ctrl+S / Ctrl+O / Ctrl+E: Save .howie project / Open project / Export 48 kHz stereo WAV
+- F1 (or Home button): Widemouth Howie Welcome & 8-Theme Gallery
 
-MAKE BEATS
-Add track > Instrument, Drum machine or Sampler. Play with the letters on your keyboard,
-the mouse, or a MIDI keyboard. Press the round red button at the top to record what you play.
-Want more instruments? Drop any SoundFont (.sf2) or FL Studio .dwp file on the window.
-
-USE YOUR PLUGINS
-VST plugins you have installed show up automatically in the effects list under Plugins
-and with the sounds of an instrument track. No installer? Put the .vst3 file in
-Documents > Howie Studio > Plugins, then Tools > Plugins > Look again.
-
-IF THE SOUND CRACKLES
-Settings > Audio setup, and choose a bigger buffer.
+MAKE MUSIC
+- Use +Synth, +Drums, +808, or +Audio in the track list to add tracks.
+- Switch between Piano Roll, Drum Machine, Mixer, FX Rack (Track & Master), and Synth & Keys.
+- Drag BPM in the top LCD to change tempo; click the timeline ruler to seek.
 
 YOUR FILES
-Everything you save is in Documents\Howie Studio.
-If the app crashes, "crash log.txt" in that folder says why.
+Projects default to Documents\Howie Studio (*.howie).

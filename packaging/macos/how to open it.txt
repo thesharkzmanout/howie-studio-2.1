@@ -1,5 +1,22 @@
-Howie Studio for Mac
+Howie Studio 2.1 for Mac
 
-1. Drag Howie Studio.app into your Applications folder.
-2. Right-click (or Control-click) Howie Studio.app and choose Open.
-3. Click Open in the confirmation dialog (only required the first time).
+Make sure you downloaded the port matching your Mac:
+- Apple Silicon (M1 / M2 / M3 / M4): Howie-Studio-v2.1.0-macOS-AppleSilicon-arm64.zip
+- Intel Mac:                         Howie-Studio-v2.1.0-macOS-Intel-amd64.zip
+
+HOW TO OPEN IT (first time only):
+1. Drag "Howie Studio.app" into your Applications folder.
+2. Double-click "Howie Studio.app".
+3. If macOS says Apple could not verify the app:
+   - Click Done (do NOT click Move to Trash).
+   - Open System Settings > Privacy & Security, scroll down, and click "Open Anyway".
+4. If macOS still shows a quarantine warning after downloading from the web,
+   open Terminal and run this one-liner once:
+     xattr -cr "/Applications/Howie Studio.app"
+   Then double-click Howie Studio.app normally!
+
+QUICK CONTROLS:
+- SPACE: Play / Pause ("Howie's Reef Beat" demo loads ready to play!)
+- ENTER: Stop & Rewind
+- Z-M / Q-P: Play live synth keys or drum pads
+- F1 (or Home button): Open the Widemouth Howie Welcome & 8-Theme Gallery

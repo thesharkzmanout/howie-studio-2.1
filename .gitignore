@@ -3,3 +3,4 @@ recovery/disasm/
 dist/
 *.exe
 howiestudio
+dist-macos/

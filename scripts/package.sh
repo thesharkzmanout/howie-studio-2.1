@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Builds and packages Linux (amd64 .tar.gz + .deb) and Windows (amd64 GUI .zip).
+# On macOS hosts, also delegates separate ARM64 & Intel builds to scripts/package_macos.sh.
 set -euo pipefail
 
 VERSION="${1:-2.1.0}"
@@ -12,46 +14,16 @@ mkdir -p "$STAGE"
 export CGO_ENABLED=0
 LDFLAGS="-s -w"
 
-echo "==> Building Howie Studio v${VERSION} (4 separate native ports: no universal Mach-O)..."
+echo "==> Building Howie Studio v${VERSION} (Linux & Windows ports)..."
 
 # ---------------------------------------------------------------------------
-# 1. macOS Apple Silicon (darwin/arm64) — standalone .app bundle
+# 1. Linux x86_64 (linux/amd64) — portable .tar.gz + Debian .deb
 # ---------------------------------------------------------------------------
-echo "==> [1/4] macOS Apple Silicon (darwin/arm64)"
-MAC_ARM="$STAGE/mac-arm64/Howie Studio for Mac (Apple Silicon)"
-mkdir -p "$MAC_ARM/Howie Studio.app/Contents/MacOS" "$MAC_ARM/Howie Studio.app/Contents/Resources"
-GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags="$LDFLAGS" -o "$MAC_ARM/Howie Studio.app/Contents/MacOS/Howie-Studio" "$ROOT"
-chmod +x "$MAC_ARM/Howie Studio.app/Contents/MacOS/Howie-Studio"
-cp "$ROOT/packaging/macos/Info.plist" "$MAC_ARM/Howie Studio.app/Contents/Info.plist"
-printf 'APPL????' > "$MAC_ARM/Howie Studio.app/Contents/PkgInfo"
-cp "$ROOT/packaging/macos/AppIcon.icns" "$MAC_ARM/Howie Studio.app/Contents/Resources/AppIcon.icns"
-cp "$ROOT/Font licence.txt" "$MAC_ARM/Howie Studio.app/Contents/Resources/Font licence.txt"
-cp "$ROOT/packaging/macos/how to open it.txt" "$MAC_ARM/how to open it.txt"
-(cd "$STAGE/mac-arm64" && zip -qr "$DIST/Howie-Studio-v${VERSION}-macOS-AppleSilicon-arm64.zip" "Howie Studio for Mac (Apple Silicon)")
-
-# ---------------------------------------------------------------------------
-# 2. macOS Intel (darwin/amd64) — standalone .app bundle
-# ---------------------------------------------------------------------------
-echo "==> [2/4] macOS Intel (darwin/amd64)"
-MAC_INTEL="$STAGE/mac-amd64/Howie Studio for Mac (Intel)"
-mkdir -p "$MAC_INTEL/Howie Studio.app/Contents/MacOS" "$MAC_INTEL/Howie Studio.app/Contents/Resources"
-GOOS=darwin GOARCH=amd64 go build -trimpath -ldflags="$LDFLAGS" -o "$MAC_INTEL/Howie Studio.app/Contents/MacOS/Howie-Studio" "$ROOT"
-chmod +x "$MAC_INTEL/Howie Studio.app/Contents/MacOS/Howie-Studio"
-cp "$ROOT/packaging/macos/Info.plist" "$MAC_INTEL/Howie Studio.app/Contents/Info.plist"
-printf 'APPL????' > "$MAC_INTEL/Howie Studio.app/Contents/PkgInfo"
-cp "$ROOT/packaging/macos/AppIcon.icns" "$MAC_INTEL/Howie Studio.app/Contents/Resources/AppIcon.icns"
-cp "$ROOT/Font licence.txt" "$MAC_INTEL/Howie Studio.app/Contents/Resources/Font licence.txt"
-cp "$ROOT/packaging/macos/how to open it.txt" "$MAC_INTEL/how to open it.txt"
-(cd "$STAGE/mac-amd64" && zip -qr "$DIST/Howie-Studio-v${VERSION}-macOS-Intel-amd64.zip" "Howie Studio for Mac (Intel)")
-
-# ---------------------------------------------------------------------------
-# 3. Linux x86_64 (linux/amd64) — portable .tar.gz + Debian .deb
-# ---------------------------------------------------------------------------
-echo "==> [3/4] Linux x86_64 (linux/amd64 .tar.gz + .deb)"
+echo "==> [Linux] x86_64 (.tar.gz + .deb)"
 LIN_DIR="$STAGE/linux-amd64/Howie-Studio"
 mkdir -p "$LIN_DIR"
 GOOS=linux GOARCH=amd64 go build -trimpath -ldflags="$LDFLAGS" -o "$LIN_DIR/Howie-Studio" "$ROOT"
-chmod +x "$LIN_DIR/Howie-Studio"
+chmod 755 "$LIN_DIR/Howie-Studio"
 cp "$ROOT/packaging/linux/Read me.txt" "$LIN_DIR/Read me.txt"
 cp "$ROOT/Font licence.txt" "$LIN_DIR/Font licence.txt"
 tar --owner=0 --group=0 -czf "$DIST/Howie-Studio-v${VERSION}-Linux-amd64.tar.gz" -C "$STAGE/linux-amd64" "Howie-Studio"
@@ -87,25 +59,23 @@ EOF
 fi
 
 # ---------------------------------------------------------------------------
-# 4. Windows x86_64 (windows/amd64) — portable .zip
+# 2. Windows x86_64 (windows/amd64) — portable GUI .zip (no console window)
 # ---------------------------------------------------------------------------
-echo "==> [4/4] Windows x86_64 (windows/amd64)"
+echo "==> [Windows] x86_64 (GUI .exe portable .zip)"
 WIN_DIR="$STAGE/windows-amd64/Howie-Studio"
 mkdir -p "$WIN_DIR"
-GOOS=windows GOARCH=amd64 go build -trimpath -ldflags="$LDFLAGS" -o "$WIN_DIR/Howie-Studio.exe" "$ROOT"
+GOOS=windows GOARCH=amd64 go build -trimpath -ldflags="$LDFLAGS -H=windowsgui" -o "$WIN_DIR/Howie-Studio.exe" "$ROOT"
 cp "$ROOT/packaging/windows/howiestudio.ico" "$WIN_DIR/howiestudio.ico"
 cp "$ROOT/packaging/windows/Read me.txt" "$WIN_DIR/Read me.txt"
 cp "$ROOT/Font licence.txt" "$WIN_DIR/Font licence.txt"
 (cd "$STAGE/windows-amd64" && zip -qr "$DIST/Howie-Studio-v${VERSION}-Windows-amd64.zip" "Howie-Studio")
 
-# Verify macOS builds are strictly single-arch (never universal Mach-O)
-if command -v file >/dev/null 2>&1; then
-	ARM_INFO="$(file "$MAC_ARM/Howie Studio.app/Contents/MacOS/Howie-Studio")"
-	INTEL_INFO="$(file "$MAC_INTEL/Howie Studio.app/Contents/MacOS/Howie-Studio")"
-	echo "$ARM_INFO" | grep -q "Mach-O 64-bit arm64" || { echo "ERROR: unexpected ARM64 Mach-O: $ARM_INFO" >&2; exit 1; }
-	echo "$ARM_INFO" | grep -qi "universal" && { echo "ERROR: ARM64 build must not be universal" >&2; exit 1; }
-	echo "$INTEL_INFO" | grep -q "Mach-O 64-bit x86_64" || { echo "ERROR: unexpected Intel Mach-O: $INTEL_INFO" >&2; exit 1; }
-	echo "$INTEL_INFO" | grep -qi "universal" && { echo "ERROR: Intel build must not be universal" >&2; exit 1; }
+# ---------------------------------------------------------------------------
+# 3. macOS (separate Apple Silicon arm64 & Intel amd64) when running on macOS
+# ---------------------------------------------------------------------------
+if [[ "$(uname -s)" == "Darwin" ]]; then
+	"$ROOT/scripts/package_macos.sh" "$VERSION"
+	cp "$ROOT/dist-macos/"Howie-Studio-*.zip "$DIST/"
 fi
 
 # Clean staging folder and emit SHA-256 checksums
