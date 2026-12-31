@@ -550,12 +550,18 @@ int main(int argc, const char *argv[]) {
             return 1;
         }
         if (pid == 0) {
-            dup2(pIn[0], STDIN_FILENO);
-            dup2(pOut[1], STDOUT_FILENO);
-            dup2(pAudio[1], 3);
+            // Move desired pipe ends to fd >= 10 first so closing originals can never close 0, 1, or 3.
+            int inFD  = fcntl(pIn[0],    F_DUPFD, 10);
+            int outFD = fcntl(pOut[1],   F_DUPFD, 10);
+            int audFD = fcntl(pAudio[1], F_DUPFD, 10);
             close(pIn[0]); close(pIn[1]);
             close(pOut[0]); close(pOut[1]);
             close(pAudio[0]); close(pAudio[1]);
+            if (inFD < 0 || outFD < 0 || audFD < 0) _exit(126);
+            dup2(inFD, STDIN_FILENO);
+            dup2(outFD, STDOUT_FILENO);
+            dup2(audFD, 3);
+            close(inFD); close(outFD); close(audFD);
             execv(studioPathBuf, cargs);
             _exit(127);
         }

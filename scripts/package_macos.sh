@@ -66,9 +66,40 @@ build_mac_port() {
 	codesign --force --deep --sign - "$APP_DIR"
 	codesign --verify --deep --strict --verbose=2 "$APP_DIR"
 
-	# 6. Smoke-test native host arch binary if matching runner
+	# 6. Smoke-test native host arch binary (version + real mmap framebuffer + audio pipe IPC)
 	if [[ "$(uname -m)" == "$CLANG_ARCH" ]]; then
 		"$APP_DIR/Contents/Resources/studio" --version
+		python3 - "$APP_DIR/Contents/Resources/studio" <<'PY'
+import os, struct, subprocess, tempfile, sys
+studio = sys.argv[1]
+with tempfile.NamedTemporaryFile(delete=False) as tf:
+    fb = tf.name
+    tf.truncate(1280 * 800 * 4)
+ar, aw = os.pipe()
+os.set_inheritable(aw, True)
+env = os.environ.copy()
+env["HOWIE_FB_PATH"] = fb
+env["HOWIE_AUDIO_FD"] = str(aw)
+try:
+    p = subprocess.Popen([studio], stdin=subprocess.PIPE, stdout=subprocess.PIPE, pass_fds=(aw,), env=env)
+    os.close(aw)
+    hdr = p.stdout.read(13)
+    assert len(hdr) == 13 and hdr[0] == 1, f"bad frame hdr: {hdr!r}"
+    w, h, sc = struct.unpack("<IIf", hdr[1:])
+    assert w == 1280 and h == 800 and sc == 1.0, f"bad dims: {w}x{h}@{sc}"
+    pcm = os.read(ar, 2048)
+    assert len(pcm) > 0, "no audio PCM received on audio pipe"
+    # Send SPACE keydown (start demo playback), then MSG_QUIT (4)
+    p.stdin.write(b"\x0e\x00\x05\x00space\x04")
+    p.stdin.flush()
+    rc = p.wait(timeout=5)
+    assert rc == 0, f"studio exited with {rc}"
+    print(f"macOS IPC smoke test OK: frame={w}x{h}@{sc}, audio_bytes={len(pcm)}, exit=0")
+finally:
+    os.close(ar)
+    if os.path.exists(fb):
+        os.unlink(fb)
+PY
 	fi
 
 	# 7. Archive with ditto to preserve macOS bundle permissions & code signature metadata
