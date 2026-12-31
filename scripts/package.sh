@@ -54,7 +54,7 @@ GOOS=linux GOARCH=amd64 go build -trimpath -ldflags="$LDFLAGS" -o "$LIN_DIR/Howi
 chmod +x "$LIN_DIR/Howie-Studio"
 cp "$ROOT/packaging/linux/Read me.txt" "$LIN_DIR/Read me.txt"
 cp "$ROOT/Font licence.txt" "$LIN_DIR/Font licence.txt"
-tar -czf "$DIST/Howie-Studio-v${VERSION}-Linux-amd64.tar.gz" -C "$STAGE/linux-amd64" "Howie-Studio"
+tar --owner=0 --group=0 -czf "$DIST/Howie-Studio-v${VERSION}-Linux-amd64.tar.gz" -C "$STAGE/linux-amd64" "Howie-Studio"
 
 if command -v dpkg-deb >/dev/null 2>&1; then
 	DEB_ROOT="$STAGE/deb"
@@ -97,6 +97,16 @@ cp "$ROOT/packaging/windows/howiestudio.ico" "$WIN_DIR/howiestudio.ico"
 cp "$ROOT/packaging/windows/Read me.txt" "$WIN_DIR/Read me.txt"
 cp "$ROOT/Font licence.txt" "$WIN_DIR/Font licence.txt"
 (cd "$STAGE/windows-amd64" && zip -qr "$DIST/Howie-Studio-v${VERSION}-Windows-amd64.zip" "Howie-Studio")
+
+# Verify macOS builds are strictly single-arch (never universal Mach-O)
+if command -v file >/dev/null 2>&1; then
+	ARM_INFO="$(file "$MAC_ARM/Howie Studio.app/Contents/MacOS/Howie-Studio")"
+	INTEL_INFO="$(file "$MAC_INTEL/Howie Studio.app/Contents/MacOS/Howie-Studio")"
+	echo "$ARM_INFO" | grep -q "Mach-O 64-bit arm64" || { echo "ERROR: unexpected ARM64 Mach-O: $ARM_INFO" >&2; exit 1; }
+	echo "$ARM_INFO" | grep -qi "universal" && { echo "ERROR: ARM64 build must not be universal" >&2; exit 1; }
+	echo "$INTEL_INFO" | grep -q "Mach-O 64-bit x86_64" || { echo "ERROR: unexpected Intel Mach-O: $INTEL_INFO" >&2; exit 1; }
+	echo "$INTEL_INFO" | grep -qi "universal" && { echo "ERROR: Intel build must not be universal" >&2; exit 1; }
+fi
 
 # Clean staging folder and emit SHA-256 checksums
 rm -rf "$STAGE"

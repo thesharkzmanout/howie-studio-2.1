@@ -1,9 +1,8 @@
-// Verbatim static strings, DSP curves, and lookup tables extracted directly
 // Verbatim DSP curves and lookup tables for Howie Studio.
 package main
 
 var jamURL = ""
-var siteURL = "https://howiestudio.com/howiestudio/"
+var siteURL = "https://github.com/thesharkzmanout/howie-studio-2.1"
 var blSite = "https://www.bandlab.com"
 
 var credits = []string{"Howie Studio", "Widemouth Howie Edition"}
