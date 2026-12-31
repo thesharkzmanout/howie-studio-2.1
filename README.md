@@ -1,34 +1,49 @@
-# Howie Studio
+# Howie Studio 2.1
 
-Zero-dependency pure-Go Digital Audio Workstation (Linux, Windows, macOS Intel & Apple Silicon), featuring the **Widemouth Howie** mascot and a refreshed dark-obsidian & headphone-gold theme system.
+<p align="center">
+  <img src="packaging/linux/icon-512.png" alt="Howie Studio — Widemouth Howie Logo" width="160"/>
+</p>
 
-## Included in This Repository
+Zero-dependency pure-Go Digital Audio Workstation (**Widemouth Howie Edition**), built for **4 separate native ports** (no universal macOS binaries):
 
-- **Complete Go module layout** (`module howiestudio`, `190+` source files across `package main` and `package vst`) with exact cross-platform `//go:build` tags.
-- **All 471 verified Go structs, interfaces, and types**, with automated byte-exact layout tests (`layout_*_test.go`).
-- **Fresh Howie Studio branding & Widemouth Howie artwork**:
-  - `assets/howie.png` & `assets/howie_head.png` (transparent hand-drawn mascot sprites)
+- **macOS Apple Silicon (`arm64`)** — standalone `Howie Studio.app`
+- **macOS Intel (`amd64`)** — standalone `Howie Studio.app`
+- **Linux (`amd64`)** — portable `.tar.gz` + installable `.deb`
+- **Windows (`amd64`)** — portable `.zip`
+
+---
+
+## Current Status (`v2.1.0-alpha` Foundation)
+
+This repository contains the complete, cleanly rebranded Go architecture, all **471 byte-verified structs & interfaces**, embedded assets, refreshed theme engine, Widemouth Howie artwork, and the first lifted & race-tested core modules:
+
+- **Branding & Artwork**
+  - `brand.go` — centralized Howie Studio v2.1 metadata
+  - `assets/howie.png` & `assets/howie_head.png` — transparent hand-drawn Widemouth Howie mascot sprites
   - `packaging/linux/icon-{192,512}.png`, `packaging/windows/howiestudio.ico`, `packaging/macos/AppIcon.icns`
-  - Clean `howiestudio.desktop`, `howiestudio.xml`, `Info.plist`, and platform READMEs
-- **Embedded audio & font assets** (`//go:embed assets`): Fira Sans fonts (`Regular`, `Medium`, `Bold`) and the `setsunai` drum kit (`.ogg` + `.wv`).
-- **Lifted & unit-tested core modules**:
-  - `brand.go` — centralized Howie Studio app metadata
-  - `theme.go` & `gfx.go` (`rgb`, `alpha`, `mixc`) — complete HSL/WCAG contrast theme engine with 8 refreshed Howie Studio themes (`Howie`, `Chomp`, `Reef`, `Midnight`, `Ember`, `Moss`, `Daylight`, `Mint`)
-  - `mascot.go` — Widemouth Howie sprite loader
+  - Clean Linux `.desktop`/MIME, macOS `Info.plist`, and platform READMEs
+- **Refreshed Color System (`theme.go`, `gfx.go`)**
+  - Complete lifted HSL + WCAG contrast palette engine (`>= 4.5:1` verified text contrast)
+  - 8 fresh themes: **Howie** (default matte charcoal-obsidian + headphone gold `#f5c542`), **Chomp**, **Reef**, **Midnight**, **Ember**, **Moss**, **Daylight**, and **Mint**
+- **Lifted Core DSP, SIMD & Codecs**
   - `fast_amd64.s`, `fast_amd64.go`, `fast_plain.go`, `fast.go` — SSE2 pixel fill/blend, AVX2+FMA complex MAC & dot product, MXCSR FTZ/DAZ, fast `db2`/`todb`
   - `hall.go` — 8-channel Householder FDN reverb with 4-stage prime allpass diffuser
   - `aiff.go` — AIFF/AIFC audio decoder (`NONE`, `twos`, `sowt`, `fl32`, `fl64`)
-  - `util.go` — `itoa`, `atof`
-  - `static_data_recovered.go` — DSP curves, scale/arpeggiator/EQ tables, and importer lookup tables
-- **Reconstruction reference**: `recovery/CALLGRAPH.md` and `recovery/GLOBALS.md` (disassembly archive uploaded separately to Drive).
+  - `mascot.go`, `util.go`, `static_data_recovered.go`
+- **Embedded Assets (`assets_embed.go`)** — Fira Sans fonts (`Regular`, `Medium`, `Bold`), Widemouth Howie sprites, and the `setsunai` drum kit (`.ogg` + `.wv`).
+- **Remaining DAW Modules (~180 files)** — Struct definitions, build tags, and exact function/line blueprints are in place across all files (with call graph in `recovery/CALLGRAPH.md` and global catalog in `recovery/GLOBALS.md`), ready to be lifted wave-by-wave into the full interactive GUI & audio engine.
 
-## Build & Test
+---
+
+## Build, Test & Package All 4 Ports Locally
 
 ```bash
-go test -race -v ./...
+# Run static checks & race-tested unit suite (including byte-exact struct layouts)
 go vet ./...
-go run .
-GOOS=windows GOARCH=amd64 go build ./...
-GOOS=darwin  GOARCH=amd64 go build ./...
-GOOS=darwin  GOARCH=arm64 go build ./...
+go test -race -v ./...
+
+# Build & package all 4 separate OS/arch ports into dist/
+./scripts/package.sh 2.1.0
 ```
+
+Pushing any `v*` tag triggers [`.github/workflows/build-ports.yml`](.github/workflows/build-ports.yml) to automatically test, build, checksum, and attach all 4 separate port packages to a GitHub Release.

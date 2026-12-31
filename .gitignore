@@ -1,4 +1,5 @@
-# Large generated disassembly files (keep locally for lifting; re-generatable from v1.91 binaries)
+# Large local reference disassembly & build outputs
 recovery/disasm/
+dist/
 *.exe
-witanestudio
+howiestudio
