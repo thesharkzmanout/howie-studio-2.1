@@ -13,6 +13,23 @@ Zero-dependency pure-Go Digital Audio Workstation (**Widemouth Howie Edition**),
 
 ---
 
+## System Requirements
+
+| | Minimum | Recommended |
+| :--- | :--- | :--- |
+| **CPU** | 64-bit dual-core (`x86_64` with SSE2, or Apple Silicon M1) | 64-bit quad-core+ (`x86_64` with AVX2 + FMA for SIMD DSP, or Apple Silicon M1/M2/M3+) |
+| **RAM** | 4 GB | 8 GB+ (16 GB for large multi-track, SoundFont, or VST3 sessions) |
+| **Storage** | 50 MB free (app only) | 1 GB+ SSD free (for projects, recordings, SoundFonts, and plugins) |
+| **Display** | 1280 × 720 | 1920 × 1080+ (HiDPI / Retina supported) |
+| **Audio** | Built-in system audio | Low-latency audio interface (CoreAudio, PipeWire, or ASIO) |
+
+### Supported Operating Systems
+- **macOS:** macOS 13.0 (Ventura) or later — use the **Apple Silicon (`arm64`)** port on M-series Macs or the **Intel (`amd64`)** port on Intel Macs.
+- **Windows:** Windows 10 or Windows 11 (64-bit `x86_64`). Supports WASAPI and ASIO audio.
+- **Linux:** Any 64-bit (`x86_64`) desktop distro (`.deb` for Ubuntu, Debian, Mint, Pop!_OS; portable `.tar.gz` for all others) with PipeWire, PulseAudio, or ALSA, plus `zenity` or `kdialog` for file pickers.
+
+---
+
 ## Current Status (`v2.1.0-alpha` Foundation)
 
 This repository contains the complete, cleanly rebranded Go architecture, all **471 byte-verified structs & interfaces**, embedded assets, refreshed theme engine, Widemouth Howie artwork, and the first lifted & race-tested core modules:
